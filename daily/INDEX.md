@@ -2,3 +2,6 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-03 06:40 | 生理学或医学 | GLP-1 肠促胰素生理与代谢治疗 | [doubao-nobel-glp1-incretin-therapy-skill](https://github.com/haibo18/doubao-nobel-glp1-incretin-therapy-skill) |
+| 2026-11-23 | 生理学或医学 | 整合素与白细胞多步黏附级联反应 | [integrin-adhesion-review](https://github.com/haibo18/integrin-adhesion-review) |
+| 2026-11-23 | 物理学 | 多铁材料与磁电耦合 | [multiferroics-review](https://github.com/haibo18/multiferroics-review) |

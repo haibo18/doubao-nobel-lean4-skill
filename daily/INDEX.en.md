@@ -2,3 +2,6 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-03 06:40 | Physiology or Medicine | GLP-1 incretin physiology and metabolic therapy | [doubao-nobel-glp1-incretin-therapy-skill](https://github.com/haibo18/doubao-nobel-glp1-incretin-therapy-skill) |
+| 2026-11-23 | Physiology or Medicine | Integrin and leukocyte multistep adhesion cascade | [integrin-adhesion-review](https://github.com/haibo18/integrin-adhesion-review) |
+| 2026-11-23 | Physics | Multiferroics and magnetoelectric coupling | [multiferroics-review](https://github.com/haibo18/multiferroics-review) |
