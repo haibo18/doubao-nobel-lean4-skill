@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-04 05:09 | Chemistry | Biomolecular condensates and intracellular liquid-liquid phase separation: membraneless organelles, multivalent interactions and disease links | [doubao-nobel-biomolecular-condensates-skill](https://github.com/haibo18/doubao-nobel-biomolecular-condensates-skill) |
 | 2026-12-04 04:09 | Physics | Fast radio bursts: millisecond transient radio pulses, magnetar engine and host-galaxy cosmology | [doubao-nobel-fast-radio-burst-skill](https://github.com/haibo18/doubao-nobel-fast-radio-burst-skill) |
 | 2026-12-04 03:10 | Economics | Unified growth theory: long-run transition from Malthusian stagnation to sustained growth, fertility-human capital choice and cross-country inequality | [doubao-nobel-unified-growth-theory-skill](https://github.com/haibo18/doubao-nobel-unified-growth-theory-skill) |
 | 2026-12-04 02:08 | Peace | Ban on torture: the UN Convention against Torture regime, prevention visits and victim redress | [doubao-nobel-anti-torture-convention-skill](https://github.com/haibo18/doubao-nobel-anti-torture-convention-skill) |
