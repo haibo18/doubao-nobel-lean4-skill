@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-03 23:08 | Chemistry | Single-atom (single-atom-site) catalysis: isolated metal active sites bridging homogeneous and heterogeneous catalysis | [doubao-nobel-single-atom-catalysis-skill](https://github.com/haibo18/doubao-nobel-single-atom-catalysis-skill) |
 | 2026-12-03 22:10 | Physics | Event Horizon Telescope (EHT): VLBI imaging of black-hole shadows (M87* and Sgr A*) | [doubao-nobel-event-horizon-telescope-skill](https://github.com/haibo18/doubao-nobel-event-horizon-telescope-skill) |
 | 2026-12-03 21:07 | Economics | Income and wealth inequality: top shares, distributional national accounts and redistributive policy | [doubao-nobel-income-wealth-inequality-skill](https://github.com/haibo18/doubao-nobel-income-wealth-inequality-skill) |
 | 2026-12-03 20:08 | Peace | Transitional justice and truth commissions: accountability, memory and reconciliation after conflict and dictatorship | [doubao-nobel-transitional-justice-truth-commissions-skill](https://github.com/haibo18/doubao-nobel-transitional-justice-truth-commissions-skill) |
