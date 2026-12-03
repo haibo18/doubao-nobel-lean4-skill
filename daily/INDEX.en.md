@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-04 03:10 | Economics | Unified growth theory: long-run transition from Malthusian stagnation to sustained growth, fertility-human capital choice and cross-country inequality | [doubao-nobel-unified-growth-theory-skill](https://github.com/haibo18/doubao-nobel-unified-growth-theory-skill) |
 | 2026-12-04 02:08 | Peace | Ban on torture: the UN Convention against Torture regime, prevention visits and victim redress | [doubao-nobel-anti-torture-convention-skill](https://github.com/haibo18/doubao-nobel-anti-torture-convention-skill) |
 | 2026-12-04 01:08 | Literature | Can Xue (Deng Xiaohua): avant-garde contemporary Chinese fiction, interiority and dreamlike narrative | [doubao-nobel-can-xue-literature-skill](https://github.com/haibo18/doubao-nobel-can-xue-literature-skill) |
 | 2026-12-04 00:09 | Physiology or Medicine | CAR-T chimeric antigen receptor T-cell therapy: engineered autologous T cells targeting tumor antigens | [doubao-nobel-car-t-cell-therapy-skill](https://github.com/haibo18/doubao-nobel-car-t-cell-therapy-skill) |
