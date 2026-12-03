@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-03 10:12 | Economics | Empirical economics of intergenerational mobility and equality of opportunity | [doubao-nobel-opportunity-mobility-skill](https://github.com/haibo18/doubao-nobel-opportunity-mobility-skill) |
 | 2026-12-03 09:15 | Peace | International humanitarian law and protection of civilians in armed conflict | [doubao-nobel-ihl-civilian-protection-skill](https://github.com/haibo18/doubao-nobel-ihl-civilian-protection-skill) |
 | 2026-12-03 08:08 | Literature | Haruki Murakami: contemporary fiction and cross-cultural literary influence | [doubao-nobel-murakami-literature-skill](https://github.com/haibo18/doubao-nobel-murakami-literature-skill) |
 | 2026-12-03 07:10 | Chemistry | Base editing & prime editing: precision genome editing | [doubao-nobel-base-prime-editing-skill](https://github.com/haibo18/doubao-nobel-base-prime-editing-skill) |
