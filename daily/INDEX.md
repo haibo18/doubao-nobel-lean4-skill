@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-04 01:08 | 文学 | 残雪（邓小华）：中国当代先锋小说、内心世界与梦境化叙事 | [doubao-nobel-can-xue-literature-skill](https://github.com/haibo18/doubao-nobel-can-xue-literature-skill) |
 | 2026-12-04 00:09 | 生理学或医学 | CAR-T 嵌合抗原受体 T 细胞疗法：工程化自体 T 细胞靶向肿瘤抗原 | [doubao-nobel-car-t-cell-therapy-skill](https://github.com/haibo18/doubao-nobel-car-t-cell-therapy-skill) |
 | 2026-12-03 23:08 | 化学 | 单原子（单原子位点）催化：孤立金属活性位点与均相/多相催化桥梁 | [doubao-nobel-single-atom-catalysis-skill](https://github.com/haibo18/doubao-nobel-single-atom-catalysis-skill) |
 | 2026-12-03 22:10 | 物理学 | 事件视界望远镜（EHT）：黑洞阴影 VLBI 干涉成像（M87* 与人马座 A*） | [doubao-nobel-event-horizon-telescope-skill](https://github.com/haibo18/doubao-nobel-event-horizon-telescope-skill) |
