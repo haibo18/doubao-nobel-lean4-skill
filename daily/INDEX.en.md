@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-03 09:15 | Peace | International humanitarian law and protection of civilians in armed conflict | [doubao-nobel-ihl-civilian-protection-skill](https://github.com/haibo18/doubao-nobel-ihl-civilian-protection-skill) |
 | 2026-12-03 08:08 | Literature | Haruki Murakami: contemporary fiction and cross-cultural literary influence | [doubao-nobel-murakami-literature-skill](https://github.com/haibo18/doubao-nobel-murakami-literature-skill) |
 | 2026-12-03 07:10 | Chemistry | Base editing & prime editing: precision genome editing | [doubao-nobel-base-prime-editing-skill](https://github.com/haibo18/doubao-nobel-base-prime-editing-skill) |
 | 2026-12-03 06:40 | Physiology or Medicine | GLP-1 incretin physiology and metabolic therapy | [doubao-nobel-glp1-incretin-therapy-skill](https://github.com/haibo18/doubao-nobel-glp1-incretin-therapy-skill) |
