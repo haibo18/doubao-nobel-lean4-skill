@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-04 03:10 | 经济学 | 统一增长理论：从马尔萨斯停滞到持续增长的长期转型、生育—人力资本选择与跨国不平等 | [doubao-nobel-unified-growth-theory-skill](https://github.com/haibo18/doubao-nobel-unified-growth-theory-skill) |
 | 2026-12-04 02:08 | 和平 | 禁止酷刑：《禁止酷刑公约》体系、预防探访机制与受害者救济 | [doubao-nobel-anti-torture-convention-skill](https://github.com/haibo18/doubao-nobel-anti-torture-convention-skill) |
 | 2026-12-04 01:08 | 文学 | 残雪（邓小华）：中国当代先锋小说、内心世界与梦境化叙事 | [doubao-nobel-can-xue-literature-skill](https://github.com/haibo18/doubao-nobel-can-xue-literature-skill) |
 | 2026-12-04 00:09 | 生理学或医学 | CAR-T 嵌合抗原受体 T 细胞疗法：工程化自体 T 细胞靶向肿瘤抗原 | [doubao-nobel-car-t-cell-therapy-skill](https://github.com/haibo18/doubao-nobel-car-t-cell-therapy-skill) |
