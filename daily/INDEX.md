@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-03 14:07 | 文学 | 玛格丽特·阿特伍德：反乌托邦小说、诗歌与文学批评 | [doubao-nobel-margaret-atwood-literature-skill](https://github.com/haibo18/doubao-nobel-margaret-atwood-literature-skill) |
 | 2026-12-03 13:08 | 生理学或医学 | 细胞衰老与衰老细胞清除（senolytics） | [doubao-nobel-senescence-senolytics-skill](https://github.com/haibo18/doubao-nobel-senescence-senolytics-skill) |
 | 2026-12-03 12:08 | 化学 | 钙钛矿太阳能电池：溶液法卤化物钙钛矿光伏与叠层器件 | [doubao-nobel-perovskite-solar-cell-skill](https://github.com/haibo18/doubao-nobel-perovskite-solar-cell-skill) |
 | 2026-12-03 11:09 | 物理学 | 宇宙暴胀：早期宇宙指数膨胀与原初扰动 | [doubao-nobel-cosmic-inflation-skill](https://github.com/haibo18/doubao-nobel-cosmic-inflation-skill) |

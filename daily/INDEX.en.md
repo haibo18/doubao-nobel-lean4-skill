@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-03 14:07 | Literature | Margaret Atwood: dystopian fiction, poetry and literary criticism | [doubao-nobel-margaret-atwood-literature-skill](https://github.com/haibo18/doubao-nobel-margaret-atwood-literature-skill) |
 | 2026-12-03 13:08 | Physiology or Medicine | Cellular senescence and senolytic clearance of senescent cells | [doubao-nobel-senescence-senolytics-skill](https://github.com/haibo18/doubao-nobel-senescence-senolytics-skill) |
 | 2026-12-03 12:08 | Chemistry | Perovskite solar cells: solution-processed halide perovskite photovoltaics and tandem devices | [doubao-nobel-perovskite-solar-cell-skill](https://github.com/haibo18/doubao-nobel-perovskite-solar-cell-skill) |
 | 2026-12-03 11:09 | Physics | Cosmic inflation: early-universe exponential expansion and primordial perturbations | [doubao-nobel-cosmic-inflation-skill](https://github.com/haibo18/doubao-nobel-cosmic-inflation-skill) |
