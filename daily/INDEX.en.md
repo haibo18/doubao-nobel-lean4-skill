@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-03 19:08 | Literature | Don DeLillo: postmodern American fiction, media, catastrophe and mortality | [doubao-nobel-don-delillo-literature-skill](https://github.com/haibo18/doubao-nobel-don-delillo-literature-skill) |
 | 2026-12-03 18:08 | Physiology or Medicine | Organoid models: stem-cell derived 3D tissue models for disease modelling, drug screening and regenerative medicine | [doubao-nobel-organoid-models-skill](https://github.com/haibo18/doubao-nobel-organoid-models-skill) |
 | 2026-12-03 17:08 | Chemistry | Artificial photosynthesis and photocatalysis: water splitting, CO2 reduction and artificial leaf devices | [doubao-nobel-artificial-photosynthesis-skill](https://github.com/haibo18/doubao-nobel-artificial-photosynthesis-skill) |
 | 2026-12-03 16:07 | Physics | Magic-angle twisted bilayer graphene: moiré flat bands, correlated insulating states and unconventional superconductivity | [doubao-nobel-magic-angle-graphene-skill](https://github.com/haibo18/doubao-nobel-magic-angle-graphene-skill) |
