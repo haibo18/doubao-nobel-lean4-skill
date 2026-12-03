@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-03 11:09 | 物理学 | 宇宙暴胀：早期宇宙指数膨胀与原初扰动 | [doubao-nobel-cosmic-inflation-skill](https://github.com/haibo18/doubao-nobel-cosmic-inflation-skill) |
 | 2026-12-03 10:12 | 经济学 | 代际流动与机会不平等的实证经济学 | [doubao-nobel-opportunity-mobility-skill](https://github.com/haibo18/doubao-nobel-opportunity-mobility-skill) |
 | 2026-12-03 09:15 | 和平 | 国际人道法与武装冲突中的平民保护 | [doubao-nobel-ihl-civilian-protection-skill](https://github.com/haibo18/doubao-nobel-ihl-civilian-protection-skill) |
 | 2026-12-03 08:08 | 文学 | 村上春树：当代小说创作与跨文化文学影响 | [doubao-nobel-murakami-literature-skill](https://github.com/haibo18/doubao-nobel-murakami-literature-skill) |
