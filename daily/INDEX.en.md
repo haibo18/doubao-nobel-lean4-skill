@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-04 01:08 | Literature | Can Xue (Deng Xiaohua): avant-garde contemporary Chinese fiction, interiority and dreamlike narrative | [doubao-nobel-can-xue-literature-skill](https://github.com/haibo18/doubao-nobel-can-xue-literature-skill) |
 | 2026-12-04 00:09 | Physiology or Medicine | CAR-T chimeric antigen receptor T-cell therapy: engineered autologous T cells targeting tumor antigens | [doubao-nobel-car-t-cell-therapy-skill](https://github.com/haibo18/doubao-nobel-car-t-cell-therapy-skill) |
 | 2026-12-03 23:08 | Chemistry | Single-atom (single-atom-site) catalysis: isolated metal active sites bridging homogeneous and heterogeneous catalysis | [doubao-nobel-single-atom-catalysis-skill](https://github.com/haibo18/doubao-nobel-single-atom-catalysis-skill) |
 | 2026-12-03 22:10 | Physics | Event Horizon Telescope (EHT): VLBI imaging of black-hole shadows (M87* and Sgr A*) | [doubao-nobel-event-horizon-telescope-skill](https://github.com/haibo18/doubao-nobel-event-horizon-telescope-skill) |
