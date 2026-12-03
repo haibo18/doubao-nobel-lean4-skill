@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-03 08:08 | 文学 | 村上春树：当代小说创作与跨文化文学影响 | [doubao-nobel-murakami-literature-skill](https://github.com/haibo18/doubao-nobel-murakami-literature-skill) |
 | 2026-12-03 07:10 | 化学 | 碱基编辑与先导编辑：精准基因组编辑 | [doubao-nobel-base-prime-editing-skill](https://github.com/haibo18/doubao-nobel-base-prime-editing-skill) |
 | 2026-12-03 06:40 | 生理学或医学 | GLP-1 肠促胰素生理与代谢治疗 | [doubao-nobel-glp1-incretin-therapy-skill](https://github.com/haibo18/doubao-nobel-glp1-incretin-therapy-skill) |
 | 2026-11-23 | 生理学或医学 | 整合素与白细胞多步黏附级联反应 | [integrin-adhesion-review](https://github.com/haibo18/integrin-adhesion-review) |
