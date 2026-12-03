@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-03 20:08 | Peace | Transitional justice and truth commissions: accountability, memory and reconciliation after conflict and dictatorship | [doubao-nobel-transitional-justice-truth-commissions-skill](https://github.com/haibo18/doubao-nobel-transitional-justice-truth-commissions-skill) |
 | 2026-12-03 19:08 | Literature | Don DeLillo: postmodern American fiction, media, catastrophe and mortality | [doubao-nobel-don-delillo-literature-skill](https://github.com/haibo18/doubao-nobel-don-delillo-literature-skill) |
 | 2026-12-03 18:08 | Physiology or Medicine | Organoid models: stem-cell derived 3D tissue models for disease modelling, drug screening and regenerative medicine | [doubao-nobel-organoid-models-skill](https://github.com/haibo18/doubao-nobel-organoid-models-skill) |
 | 2026-12-03 17:08 | Chemistry | Artificial photosynthesis and photocatalysis: water splitting, CO2 reduction and artificial leaf devices | [doubao-nobel-artificial-photosynthesis-skill](https://github.com/haibo18/doubao-nobel-artificial-photosynthesis-skill) |

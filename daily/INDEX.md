@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-03 20:08 | 和平 | 过渡正义与真相委员会：冲突与独裁转型后的追责、记忆与和解 | [doubao-nobel-transitional-justice-truth-commissions-skill](https://github.com/haibo18/doubao-nobel-transitional-justice-truth-commissions-skill) |
 | 2026-12-03 19:08 | 文学 | 唐·德里罗：美国后现代小说、媒介、灾难与死亡主题 | [doubao-nobel-don-delillo-literature-skill](https://github.com/haibo18/doubao-nobel-don-delillo-literature-skill) |
 | 2026-12-03 18:08 | 生理学或医学 | 类器官模型：源自干细胞的三维组织模型与疾病、药物研究 | [doubao-nobel-organoid-models-skill](https://github.com/haibo18/doubao-nobel-organoid-models-skill) |
 | 2026-12-03 17:08 | 化学 | 人工光合作用与光催化：水分解、二氧化碳还原与人造叶片器件 | [doubao-nobel-artificial-photosynthesis-skill](https://github.com/haibo18/doubao-nobel-artificial-photosynthesis-skill) |
