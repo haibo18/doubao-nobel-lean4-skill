@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-03 17:08 | 化学 | 人工光合作用与光催化：水分解、二氧化碳还原与人造叶片器件 | [doubao-nobel-artificial-photosynthesis-skill](https://github.com/haibo18/doubao-nobel-artificial-photosynthesis-skill) |
 | 2026-12-03 16:07 | 物理学 | 魔角双层石墨烯：莫尔平带、关联绝缘态与非常规超导 | [doubao-nobel-magic-angle-graphene-skill](https://github.com/haibo18/doubao-nobel-magic-angle-graphene-skill) |
 | 2026-12-03 15:09 | 和平 | 妇女、和平与安全：安理会第1325号决议框架下女性参与冲突预防、调解与和平建设 | [doubao-nobel-women-peace-security-skill](https://github.com/haibo18/doubao-nobel-women-peace-security-skill) |
 | 2026-12-03 14:07 | 文学 | 玛格丽特·阿特伍德：反乌托邦小说、诗歌与文学批评 | [doubao-nobel-margaret-atwood-literature-skill](https://github.com/haibo18/doubao-nobel-margaret-atwood-literature-skill) |

@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-03 17:08 | Chemistry | Artificial photosynthesis and photocatalysis: water splitting, CO2 reduction and artificial leaf devices | [doubao-nobel-artificial-photosynthesis-skill](https://github.com/haibo18/doubao-nobel-artificial-photosynthesis-skill) |
 | 2026-12-03 16:07 | Physics | Magic-angle twisted bilayer graphene: moiré flat bands, correlated insulating states and unconventional superconductivity | [doubao-nobel-magic-angle-graphene-skill](https://github.com/haibo18/doubao-nobel-magic-angle-graphene-skill) |
 | 2026-12-03 15:09 | Peace | Women, Peace and Security: women's participation in conflict prevention, mediation and peacebuilding under UNSCR 1325 | [doubao-nobel-women-peace-security-skill](https://github.com/haibo18/doubao-nobel-women-peace-security-skill) |
 | 2026-12-03 14:07 | Literature | Margaret Atwood: dystopian fiction, poetry and literary criticism | [doubao-nobel-margaret-atwood-literature-skill](https://github.com/haibo18/doubao-nobel-margaret-atwood-literature-skill) |
