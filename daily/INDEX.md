@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-03 18:08 | 生理学或医学 | 类器官模型：源自干细胞的三维组织模型与疾病、药物研究 | [doubao-nobel-organoid-models-skill](https://github.com/haibo18/doubao-nobel-organoid-models-skill) |
 | 2026-12-03 17:08 | 化学 | 人工光合作用与光催化：水分解、二氧化碳还原与人造叶片器件 | [doubao-nobel-artificial-photosynthesis-skill](https://github.com/haibo18/doubao-nobel-artificial-photosynthesis-skill) |
 | 2026-12-03 16:07 | 物理学 | 魔角双层石墨烯：莫尔平带、关联绝缘态与非常规超导 | [doubao-nobel-magic-angle-graphene-skill](https://github.com/haibo18/doubao-nobel-magic-angle-graphene-skill) |
 | 2026-12-03 15:09 | 和平 | 妇女、和平与安全：安理会第1325号决议框架下女性参与冲突预防、调解与和平建设 | [doubao-nobel-women-peace-security-skill](https://github.com/haibo18/doubao-nobel-women-peace-security-skill) |
