@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-05 00:09 | Physiology or Medicine | AAV vectors and in vivo gene replacement therapy: rAAV capsids, gene delivery and one-shot treatments for inherited disease | [doubao-nobel-aav-vector-gene-therapy-skill](https://github.com/haibo18/doubao-nobel-aav-vector-gene-therapy-skill) |
 | 2026-12-04 23:08 | Chemistry | MXenes: two-dimensional early-transition-metal carbides/nitrides — selective etching of MAX phases, surface-termination chemistry and compositional tuning | [doubao-nobel-mxene-2d-carbide-nitride-skill](https://github.com/haibo18/doubao-nobel-mxene-2d-carbide-nitride-skill) |
 | 2026-12-04 22:09 | Physics | Pulsar timing arrays and the nanohertz stochastic gravitational-wave background: Hellings-Downs inter-pulsar correlations, supermassive black-hole binaries and a new low-frequency GW window | [doubao-nobel-pulsar-timing-array-gwb-skill](https://github.com/haibo18/doubao-nobel-pulsar-timing-array-gwb-skill) |
 | 2026-12-04 21:08 | Economics | Firm heterogeneity in international trade and the new new trade theory (Melitz model): fixed export costs, productivity selection and between-firm reallocation | [doubao-nobel-firm-heterogeneity-trade-melitz-skill](https://github.com/haibo18/doubao-nobel-firm-heterogeneity-trade-melitz-skill) |
