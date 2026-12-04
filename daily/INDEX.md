@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 00:09 | 生理学或医学 | AAV 载体与体内基因替代治疗：rAAV 衣壳、基因递送与遗传病一次性疗法 | [doubao-nobel-aav-vector-gene-therapy-skill](https://github.com/haibo18/doubao-nobel-aav-vector-gene-therapy-skill) |
 | 2026-12-04 23:08 | 化学 | MXene：二维早期过渡金属碳化物/氮化物——MAX 相选择性刻蚀、表面端基化学与组分调控 | [doubao-nobel-mxene-2d-carbide-nitride-skill](https://github.com/haibo18/doubao-nobel-mxene-2d-carbide-nitride-skill) |
 | 2026-12-04 22:09 | 物理学 | 脉冲星计时阵列与纳赫兹随机引力波背景：Hellings-Downs 脉冲星间相关、超大质量双黑洞与低频引力波新窗口 | [doubao-nobel-pulsar-timing-array-gwb-skill](https://github.com/haibo18/doubao-nobel-pulsar-timing-array-gwb-skill) |
 | 2026-12-04 21:08 | 经济学 | 企业异质性国际贸易与新新贸易理论（Melitz 模型）：出口固定成本、生产率选择与企业间资源再配置 | [doubao-nobel-firm-heterogeneity-trade-melitz-skill](https://github.com/haibo18/doubao-nobel-firm-heterogeneity-trade-melitz-skill) |
