@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-04 19:10 | 文学 | 余华：中国当代先锋—现实主义小说、苦难叙事与平民命运 | [doubao-nobel-yu-hua-literature-skill](https://github.com/haibo18/doubao-nobel-yu-hua-literature-skill) |
 | 2026-12-04 18:09 | 生理学或医学 | 空间转录组学与空间组学：位置条形码与多重原位成像，在保留组织坐标的条件下绘制基因表达图谱 | [doubao-nobel-spatial-transcriptomics-omics-skill](https://github.com/haibo18/doubao-nobel-spatial-transcriptomics-omics-skill) |
 | 2026-12-04 17:11 | 化学 | 自组装单分子层（SAMs）：氧化物与金属表面的分子级有序有机薄膜，锚定头基、链堆积与末端官能化 | [doubao-nobel-self-assembled-monolayers-skill](https://github.com/haibo18/doubao-nobel-self-assembled-monolayers-skill) |
 | 2026-12-04 16:08 | 物理学 | 暗物质直接探测：地下液氙 WIMP 搜索、中微子本底墙与下一代探测器 | [doubao-nobel-dark-matter-direct-detection-skill](https://github.com/haibo18/doubao-nobel-dark-matter-direct-detection-skill) |
