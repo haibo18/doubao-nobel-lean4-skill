@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-05 03:10 | Economics | Urban economics and housing markets: monocentric location model, across-city spatial equilibrium and agglomeration economies | [doubao-nobel-urban-economics-spatial-equilibrium-skill](https://github.com/haibo18/doubao-nobel-urban-economics-spatial-equilibrium-skill) |
 | 2026-12-05 02:09 | Peace | Modern slavery, forced labour and human trafficking: international legal framework, victim protection and accountability | [doubao-nobel-modern-slavery-trafficking-skill](https://github.com/haibo18/doubao-nobel-modern-slavery-trafficking-skill) |
 | 2026-12-05 01:09 | Literature | Ian McEwan: contemporary British fiction, moral-dilemma narrative and cross-media adaptation | [doubao-nobel-ian-mcewan-literature-skill](https://github.com/haibo18/doubao-nobel-ian-mcewan-literature-skill) |
 | 2026-12-05 00:09 | Physiology or Medicine | AAV vectors and in vivo gene replacement therapy: rAAV capsids, gene delivery and one-shot treatments for inherited disease | [doubao-nobel-aav-vector-gene-therapy-skill](https://github.com/haibo18/doubao-nobel-aav-vector-gene-therapy-skill) |
