@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-04 21:08 | 经济学 | 企业异质性国际贸易与新新贸易理论（Melitz 模型）：出口固定成本、生产率选择与企业间资源再配置 | [doubao-nobel-firm-heterogeneity-trade-melitz-skill](https://github.com/haibo18/doubao-nobel-firm-heterogeneity-trade-melitz-skill) |
 | 2026-12-04 20:08 | 和平 | 武装冲突中的儿童：禁止招募与使用儿童兵的国际法框架、解救与重返社会 | [doubao-nobel-child-soldiers-protection-skill](https://github.com/haibo18/doubao-nobel-child-soldiers-protection-skill) |
 | 2026-12-04 19:10 | 文学 | 余华：中国当代先锋—现实主义小说、苦难叙事与平民命运 | [doubao-nobel-yu-hua-literature-skill](https://github.com/haibo18/doubao-nobel-yu-hua-literature-skill) |
 | 2026-12-04 18:09 | 生理学或医学 | 空间转录组学与空间组学：位置条形码与多重原位成像，在保留组织坐标的条件下绘制基因表达图谱 | [doubao-nobel-spatial-transcriptomics-omics-skill](https://github.com/haibo18/doubao-nobel-spatial-transcriptomics-omics-skill) |
@@ -14,7 +15,7 @@
 | 2026-12-04 11:08 | 化学 | 碳氢键（C–H）活化与选择性官能化：导向金属催化、卡宾插入与自由基策略、后期分子编辑 | [doubao-nobel-ch-bond-activation-skill](https://github.com/haibo18/doubao-nobel-ch-bond-activation-skill) |
 | 2026-12-04 10:09 | 物理学 | 铁基高温超导与非常规超导电性：2008 年第二个高温超导家族、自旋涨落配对与 s± 序参数 | [doubao-nobel-iron-based-superconductivity-skill](https://github.com/haibo18/doubao-nobel-iron-based-superconductivity-skill) |
 | 2026-12-04 09:10 | 生理学或医学 | 肠道微生物组与宿主代谢/免疫互作：无菌动物模型、能量收割、短链脂肪酸与微生态干预 | [doubao-nobel-gut-microbiome-host-metabolism-skill](https://github.com/haibo18/doubao-nobel-gut-microbiome-host-metabolism-skill) |
-| 2026-12-04 08:08 | 化学 | 温和条件氮气活化与人工固氮合成氨：均相金属配合物、多相氢化物/载体催化与电化学/光化学固氮 | [doubao-nobel-nitrogen-fixation-ammonia-skill](https://github.com/haibo18/doubao-nobel-nitrogen-fixation-ammonia-skill) |
+| 2026-12-04 08:08 | 化学 | 温和条件氮气活化与人工固氮合成氨：均相金属配合物、多相氢化物/载体催化与电化学/光化学固氮 | [doubao-nobel-nitrogen-fixation-ammonia-skill](https://github.com/haibo18/doubao-nitrogen-fixation-ammonia-skill) |
 | 2026-12-04 07:08 | 物理学 | 时间晶体：时间平移对称性自发破缺、周期驱动多体局域化系统中的离散时间晶体与量子模拟 | [doubao-nobel-time-crystal-skill](https://github.com/haibo18/doubao-nobel-time-crystal-skill) |
 | 2026-12-04 06:08 | 生理学或医学 | Nav1.7（SCN9A）电压门控钠通道与疼痛感知：人类遗传学、伤害性神经元兴奋性与镇痛靶点 | [doubao-nobel-nav17-pain-sodium-channel-skill](https://github.com/haibo18/doubao-nobel-nav17-pain-sodium-channel-skill) |
 | 2026-12-04 05:09 | 化学 | 生物分子凝聚体与细胞内液-液相分离：无膜细胞器、多价相互作用与疾病关联 | [doubao-nobel-biomolecular-condensates-skill](https://github.com/haibo18/doubao-nobel-biomolecular-condensates-skill) |
