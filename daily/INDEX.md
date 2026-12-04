@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-04 20:08 | 和平 | 武装冲突中的儿童：禁止招募与使用儿童兵的国际法框架、解救与重返社会 | [doubao-nobel-child-soldiers-protection-skill](https://github.com/haibo18/doubao-nobel-child-soldiers-protection-skill) |
 | 2026-12-04 19:10 | 文学 | 余华：中国当代先锋—现实主义小说、苦难叙事与平民命运 | [doubao-nobel-yu-hua-literature-skill](https://github.com/haibo18/doubao-nobel-yu-hua-literature-skill) |
 | 2026-12-04 18:09 | 生理学或医学 | 空间转录组学与空间组学：位置条形码与多重原位成像，在保留组织坐标的条件下绘制基因表达图谱 | [doubao-nobel-spatial-transcriptomics-omics-skill](https://github.com/haibo18/doubao-nobel-spatial-transcriptomics-omics-skill) |
 | 2026-12-04 17:11 | 化学 | 自组装单分子层（SAMs）：氧化物与金属表面的分子级有序有机薄膜，锚定头基、链堆积与末端官能化 | [doubao-nobel-self-assembled-monolayers-skill](https://github.com/haibo18/doubao-nobel-self-assembled-monolayers-skill) |
