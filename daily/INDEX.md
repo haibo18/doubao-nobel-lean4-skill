@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 03:10 | 经济学 | 城市经济学与住房市场：单中心区位模型、跨城空间均衡与集聚经济 | [doubao-nobel-urban-economics-spatial-equilibrium-skill](https://github.com/haibo18/doubao-nobel-urban-economics-spatial-equilibrium-skill) |
 | 2026-12-05 02:09 | 和平 | 现代奴役、强迫劳动与人口贩运：国际法框架、受害者保护与责任追究 | [doubao-nobel-modern-slavery-trafficking-skill](https://github.com/haibo18/doubao-nobel-modern-slavery-trafficking-skill) |
 | 2026-12-05 01:09 | 文学 | 伊恩·麦克尤恩：英国当代小说、道德困境叙事与跨媒介改编 | [doubao-nobel-ian-mcewan-literature-skill](https://github.com/haibo18/doubao-nobel-ian-mcewan-literature-skill) |
 | 2026-12-05 00:09 | 生理学或医学 | AAV 载体与体内基因替代治疗：rAAV 衣壳、基因递送与遗传病一次性疗法 | [doubao-nobel-aav-vector-gene-therapy-skill](https://github.com/haibo18/doubao-nobel-aav-vector-gene-therapy-skill) |
