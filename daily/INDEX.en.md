@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-04 14:08 | Peace | Abolition of the death penalty: UN treaty regime, regional treaties, moratorium initiatives and right-to-life safeguards | [doubao-nobel-abolition-death-penalty-skill](https://github.com/haibo18/doubao-nobel-abolition-death-penalty-skill) |
 | 2026-12-04 13:09 | Literature | Yan Lianke: contemporary Chinese fiction, rural writing, absurdist and "myth-realist" narrative | [doubao-nobel-yan-lianke-literature-skill](https://github.com/haibo18/doubao-nobel-yan-lianke-literature-skill) |
 | 2026-12-04 12:10 | Physiology or Medicine | Single-cell RNA sequencing (scRNA-seq): single-cell-resolution transcriptomes, cell atlases, developmental trajectories and disease heterogeneity | [doubao-nobel-single-cell-rna-seq-skill](https://github.com/haibo18/doubao-nobel-single-cell-rna-seq-skill) |
 | 2026-12-04 11:08 | Chemistry | C–H bond activation and selective functionalization: directed metal catalysis, carbene insertion and radical strategies, late-stage molecular editing | [doubao-nobel-ch-bond-activation-skill](https://github.com/haibo18/doubao-nobel-ch-bond-activation-skill) |
