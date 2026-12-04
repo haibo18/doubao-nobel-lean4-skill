@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-05 05:10 | Chemistry | PROTAC targeted protein degradation: heterobifunctional degraders recruiting E3 ubiquitin ligases to destroy disease-causing proteins | [doubao-nobel-protac-targeted-protein-degradation-skill](https://github.com/haibo18/doubao-nobel-protac-targeted-protein-degradation-skill) |
 | 2026-12-05 04:08 | Physics | Weyl semimetals and condensed-matter Weyl fermions: chiral momentum-space nodes, Fermi-arc surface states and topological electronic materials | [doubao-nobel-weyl-semimetal-topological-fermion-skill](https://github.com/haibo18/doubao-nobel-weyl-semimetal-topological-fermion-skill) |
 | 2026-12-05 03:10 | Economics | Urban economics and housing markets: monocentric location model, across-city spatial equilibrium and agglomeration economies | [doubao-nobel-urban-economics-spatial-equilibrium-skill](https://github.com/haibo18/doubao-nobel-urban-economics-spatial-equilibrium-skill) |
 | 2026-12-05 02:09 | Peace | Modern slavery, forced labour and human trafficking: international legal framework, victim protection and accountability | [doubao-nobel-modern-slavery-trafficking-skill](https://github.com/haibo18/doubao-nobel-modern-slavery-trafficking-skill) |
