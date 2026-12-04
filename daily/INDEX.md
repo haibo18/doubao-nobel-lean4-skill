@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-04 12:10 | 生理学或医学 | 单细胞 RNA 测序（scRNA-seq）：单细胞分辨率转录组、细胞图谱、发育轨迹与疾病异质性 | [doubao-nobel-single-cell-rna-seq-skill](https://github.com/haibo18/doubao-nobel-single-cell-rna-seq-skill) |
 | 2026-12-04 11:08 | 化学 | 碳氢键（C–H）活化与选择性官能化：导向金属催化、卡宾插入与自由基策略、后期分子编辑 | [doubao-nobel-ch-bond-activation-skill](https://github.com/haibo18/doubao-nobel-ch-bond-activation-skill) |
 | 2026-12-04 10:09 | 物理学 | 铁基高温超导与非常规超导电性：2008 年第二个高温超导家族、自旋涨落配对与 s± 序参数 | [doubao-nobel-iron-based-superconductivity-skill](https://github.com/haibo18/doubao-nobel-iron-based-superconductivity-skill) |
 | 2026-12-04 09:10 | 生理学或医学 | 肠道微生物组与宿主代谢/免疫互作：无菌动物模型、能量收割、短链脂肪酸与微生态干预 | [doubao-nobel-gut-microbiome-host-metabolism-skill](https://github.com/haibo18/doubao-nobel-gut-microbiome-host-metabolism-skill) |
