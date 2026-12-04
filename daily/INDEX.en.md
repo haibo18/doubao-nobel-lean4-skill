@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-04 09:10 | Physiology or Medicine | Gut microbiome and host metabolism/immunity: gnotobiotic models, energy harvest, short-chain fatty acids and microbiota-based intervention | [doubao-nobel-gut-microbiome-host-metabolism-skill](https://github.com/haibo18/doubao-nobel-gut-microbiome-host-metabolism-skill) |
 | 2026-12-04 08:08 | Chemistry | Mild-condition dinitrogen activation and artificial nitrogen fixation: homogeneous metal complexes, heterogeneous hydride/support catalysis and electrochemical/photochemical ammonia synthesis | [doubao-nobel-nitrogen-fixation-ammonia-skill](https://github.com/haibo18/doubao-nobel-nitrogen-fixation-ammonia-skill) |
 | 2026-12-04 07:08 | Physics | Time crystals: spontaneous breaking of time-translation symmetry, discrete time crystals in driven many-body localized systems and quantum simulation | [doubao-nobel-time-crystal-skill](https://github.com/haibo18/doubao-nobel-time-crystal-skill) |
 | 2026-12-04 06:08 | Physiology or Medicine | Nav1.7 (SCN9A) voltage-gated sodium channel and pain perception: human genetics, nociceptor excitability and analgesic targets | [doubao-nobel-nav17-pain-sodium-channel-skill](https://github.com/haibo18/doubao-nobel-nav17-pain-sodium-channel-skill) |
