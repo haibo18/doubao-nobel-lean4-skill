@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-04 19:10 | Literature | Yu Hua: contemporary Chinese avant-garde-to-realist fiction, suffering narrative and the fate of ordinary people | [doubao-nobel-yu-hua-literature-skill](https://github.com/haibo18/doubao-nobel-yu-hua-literature-skill) |
 | 2026-12-04 18:09 | Physiology or Medicine | Spatial transcriptomics / spatial omics: positional barcoding and multiplexed in situ imaging mapping gene expression with tissue coordinates | [doubao-nobel-spatial-transcriptomics-omics-skill](https://github.com/haibo18/doubao-nobel-spatial-transcriptomics-omics-skill) |
 | 2026-12-04 17:11 | Chemistry | Self-assembled monolayers (SAMs): molecularly ordered organic films on oxide and metal surfaces, anchoring headgroups, chain packing and terminal functionality | [doubao-nobel-self-assembled-monolayers-skill](https://github.com/haibo18/doubao-nobel-self-assembled-monolayers-skill) |
 | 2026-12-04 16:08 | Physics | Dark matter direct detection: underground liquid-xenon WIMP searches, the neutrino-floor background and next-generation detectors | [doubao-nobel-dark-matter-direct-detection-skill](https://github.com/haibo18/doubao-nobel-dark-matter-direct-detection-skill) |
@@ -38,6 +39,6 @@
 | 2026-12-03 09:15 | Peace | International humanitarian law and protection of civilians in armed conflict | [doubao-nobel-ihl-civilian-protection-skill](https://github.com/haibo18/doubao-nobel-ihl-civilian-protection-skill) |
 | 2026-12-03 08:08 | Literature | Haruki Murakami: contemporary fiction and cross-cultural literary influence | [doubao-nobel-murakami-literature-skill](https://github.com/haibo18/doubao-nobel-murakami-literature-skill) |
 | 2026-12-03 07:10 | Chemistry | Base editing & prime editing: precision genome editing | [doubao-nobel-base-prime-editing-skill](https://github.com/haibo18/doubao-nobel-base-prime-editing-skill) |
-| 2026-12-03 06:40 | Physiology or Medicine | GLP-1 incretin physiology and metabolic therapy | [doubao-nobel-glp1-incretin-therapy-skill](https://github.com/haibo18/doubao-nobel-glp1-incretin-therapy-skill) |
+| 2026-12-02 22:40 | Physiology or Medicine | GLP-1 incretin physiology and metabolic therapy | [doubao-nobel-glp1-incretin-therapy-skill](https://github.com/haibo18/doubao-nobel-glp1-incretin-therapy-skill) |
 | 2026-11-23 | Physiology or Medicine | Integrin and leukocyte multistep adhesion cascade | [integrin-adhesion-review](https://github.com/haibo18/integrin-adhesion-review) |
 | 2026-11-23 | Physics | Multiferroics and magnetoelectric coupling | [multiferroics-review](https://github.com/haibo18/multiferroics-review) |
