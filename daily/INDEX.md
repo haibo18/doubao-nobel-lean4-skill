@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-04 08:08 | 化学 | 温和条件氮气活化与人工固氮合成氨：均相金属配合物、多相氢化物/载体催化与电化学/光化学固氮 | [doubao-nobel-nitrogen-fixation-ammonia-skill](https://github.com/haibo18/doubao-nobel-nitrogen-fixation-ammonia-skill) |
 | 2026-12-04 07:08 | 物理学 | 时间晶体：时间平移对称性自发破缺、周期驱动多体局域化系统中的离散时间晶体与量子模拟 | [doubao-nobel-time-crystal-skill](https://github.com/haibo18/doubao-nobel-time-crystal-skill) |
 | 2026-12-04 06:08 | 生理学或医学 | Nav1.7（SCN9A）电压门控钠通道与疼痛感知：人类遗传学、伤害性神经元兴奋性与镇痛靶点 | [doubao-nobel-nav17-pain-sodium-channel-skill](https://github.com/haibo18/doubao-nobel-nav17-pain-sodium-channel-skill) |
 | 2026-12-04 05:09 | 化学 | 生物分子凝聚体与细胞内液-液相分离：无膜细胞器、多价相互作用与疾病关联 | [doubao-nobel-biomolecular-condensates-skill](https://github.com/haibo18/doubao-nobel-biomolecular-condensates-skill) |
