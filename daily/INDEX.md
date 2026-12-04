@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-04 16:08 | 物理学 | 暗物质直接探测：地下液氙 WIMP 搜索、中微子本底墙与下一代探测器 | [doubao-nobel-dark-matter-direct-detection-skill](https://github.com/haibo18/doubao-nobel-dark-matter-direct-detection-skill) |
 | 2026-12-04 15:09 | 经济学 | 技术变革、自动化与劳动市场极化：任务偏向型技术变革、常规任务替代与就业结构分化 | [doubao-nobel-tech-change-labor-polarization-skill](https://github.com/haibo18/doubao-nobel-tech-change-labor-polarization-skill) |
 | 2026-12-04 14:08 | 和平 | 废除死刑：联合国公约体系、区域条约、暂停处决倡议与生命权保障 | [doubao-nobel-abolition-death-penalty-skill](https://github.com/haibo18/doubao-nobel-abolition-death-penalty-skill) |
 | 2026-12-04 13:09 | 文学 | 阎连科：中国当代小说、乡土书写、荒诞与“神实主义”叙事 | [doubao-nobel-yan-lianke-literature-skill](https://github.com/haibo18/doubao-nobel-yan-lianke-literature-skill) |
