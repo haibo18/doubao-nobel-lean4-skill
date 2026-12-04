@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-04 16:08 | Physics | Dark matter direct detection: underground liquid-xenon WIMP searches, the neutrino-floor background and next-generation detectors | [doubao-nobel-dark-matter-direct-detection-skill](https://github.com/haibo18/doubao-nobel-dark-matter-direct-detection-skill) |
 | 2026-12-04 15:09 | Economics | Technological change, automation and labor-market polarization: task-biased technical change, routine-task substitution and employment structure | [doubao-nobel-tech-change-labor-polarization-skill](https://github.com/haibo18/doubao-nobel-tech-change-labor-polarization-skill) |
 | 2026-12-04 14:08 | Peace | Abolition of the death penalty: UN treaty regime, regional treaties, moratorium initiatives and right-to-life safeguards | [doubao-nobel-abolition-death-penalty-skill](https://github.com/haibo18/doubao-nobel-abolition-death-penalty-skill) |
 | 2026-12-04 13:09 | Literature | Yan Lianke: contemporary Chinese fiction, rural writing, absurdist and "myth-realist" narrative | [doubao-nobel-yan-lianke-literature-skill](https://github.com/haibo18/doubao-nobel-yan-lianke-literature-skill) |
