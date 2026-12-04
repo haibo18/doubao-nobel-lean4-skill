@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-05 01:09 | Literature | Ian McEwan: contemporary British fiction, moral-dilemma narrative and cross-media adaptation | [doubao-nobel-ian-mcewan-literature-skill](https://github.com/haibo18/doubao-nobel-ian-mcewan-literature-skill) |
 | 2026-12-05 00:09 | Physiology or Medicine | AAV vectors and in vivo gene replacement therapy: rAAV capsids, gene delivery and one-shot treatments for inherited disease | [doubao-nobel-aav-vector-gene-therapy-skill](https://github.com/haibo18/doubao-nobel-aav-vector-gene-therapy-skill) |
 | 2026-12-04 23:08 | Chemistry | MXenes: two-dimensional early-transition-metal carbides/nitrides — selective etching of MAX phases, surface-termination chemistry and compositional tuning | [doubao-nobel-mxene-2d-carbide-nitride-skill](https://github.com/haibo18/doubao-nobel-mxene-2d-carbide-nitride-skill) |
 | 2026-12-04 22:09 | Physics | Pulsar timing arrays and the nanohertz stochastic gravitational-wave background: Hellings-Downs inter-pulsar correlations, supermassive black-hole binaries and a new low-frequency GW window | [doubao-nobel-pulsar-timing-array-gwb-skill](https://github.com/haibo18/doubao-nobel-pulsar-timing-array-gwb-skill) |
