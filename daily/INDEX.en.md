@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-04 17:11 | Chemistry | Self-assembled monolayers (SAMs): molecularly ordered organic films on oxide and metal surfaces, anchoring headgroups, chain packing and terminal functionality | [doubao-nobel-self-assembled-monolayers-skill](https://github.com/haibo18/doubao-nobel-self-assembled-monolayers-skill) |
 | 2026-12-04 16:08 | Physics | Dark matter direct detection: underground liquid-xenon WIMP searches, the neutrino-floor background and next-generation detectors | [doubao-nobel-dark-matter-direct-detection-skill](https://github.com/haibo18/doubao-nobel-dark-matter-direct-detection-skill) |
 | 2026-12-04 15:09 | Economics | Technological change, automation and labor-market polarization: task-biased technical change, routine-task substitution and employment structure | [doubao-nobel-tech-change-labor-polarization-skill](https://github.com/haibo18/doubao-nobel-tech-change-labor-polarization-skill) |
 | 2026-12-04 14:08 | Peace | Abolition of the death penalty: UN treaty regime, regional treaties, moratorium initiatives and right-to-life safeguards | [doubao-nobel-abolition-death-penalty-skill](https://github.com/haibo18/doubao-nobel-abolition-death-penalty-skill) |
