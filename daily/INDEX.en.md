@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-04 10:09 | Physics | Iron-based high-Tc superconductivity and unconventional pairing: the second high-Tc family of 2008, spin-fluctuation pairing and s± order parameter | [doubao-nobel-iron-based-superconductivity-skill](https://github.com/haibo18/doubao-nobel-iron-based-superconductivity-skill) |
 | 2026-12-04 09:10 | Physiology or Medicine | Gut microbiome and host metabolism/immunity: gnotobiotic models, energy harvest, short-chain fatty acids and microbiota-based intervention | [doubao-nobel-gut-microbiome-host-metabolism-skill](https://github.com/haibo18/doubao-nobel-gut-microbiome-host-metabolism-skill) |
 | 2026-12-04 08:08 | Chemistry | Mild-condition dinitrogen activation and artificial nitrogen fixation: homogeneous metal complexes, heterogeneous hydride/support catalysis and electrochemical/photochemical ammonia synthesis | [doubao-nobel-nitrogen-fixation-ammonia-skill](https://github.com/haibo18/doubao-nobel-nitrogen-fixation-ammonia-skill) |
 | 2026-12-04 07:08 | Physics | Time crystals: spontaneous breaking of time-translation symmetry, discrete time crystals in driven many-body localized systems and quantum simulation | [doubao-nobel-time-crystal-skill](https://github.com/haibo18/doubao-nobel-time-crystal-skill) |
