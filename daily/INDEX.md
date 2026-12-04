@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 05:10 | 化学 | PROTAC 靶向蛋白降解：异双功能降解剂招募 E3 泛素连接酶清除致病蛋白 | [doubao-nobel-protac-targeted-protein-degradation-skill](https://github.com/haibo18/doubao-nobel-protac-targeted-protein-degradation-skill) |
 | 2026-12-05 04:08 | 物理学 | 外尔半金属与凝聚态外尔费米子：动量空间手性节点、费米弧表面态与拓扑电子材料 | [doubao-nobel-weyl-semimetal-topological-fermion-skill](https://github.com/haibo18/doubao-nobel-weyl-semimetal-topological-fermion-skill) |
 | 2026-12-05 03:10 | 经济学 | 城市经济学与住房市场：单中心区位模型、跨城空间均衡与集聚经济 | [doubao-nobel-urban-economics-spatial-equilibrium-skill](https://github.com/haibo18/doubao-nobel-urban-economics-spatial-equilibrium-skill) |
 | 2026-12-05 02:09 | 和平 | 现代奴役、强迫劳动与人口贩运：国际法框架、受害者保护与责任追究 | [doubao-nobel-modern-slavery-trafficking-skill](https://github.com/haibo18/doubao-nobel-modern-slavery-trafficking-skill) |
