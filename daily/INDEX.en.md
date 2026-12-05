@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-06 00:09 | Literature | Karl Ove Knausgård: Norwegian autobiographical fiction, the My Struggle cycle and the literary writing of ordinary experience | [doubao-nobel-knausgaard-literature-skill](https://github.com/haibo18/doubao-nobel-knausgaard-literature-skill) |
 | 2026-12-05 23:09 | Physiology or Medicine | Unfolded protein response (UPR) and ER-stress signaling: IRE1/XBP1, PERK-eIF2α and ATF6 branches and protein-folding quality control | [doubao-nobel-unfolded-protein-response-er-stress-skill](https://github.com/haibo18/doubao-nobel-unfolded-protein-response-er-stress-skill) |
 | 2026-12-05 22:11 | Chemistry | Reversible-deactivation radical polymerization (RDRP) and atom transfer radical polymerization (ATRP): reversible active/dormant equilibrium, controlled molecular weight, narrow dispersity and tailor-made macromolecular architecture (NMP, RAFT families) | [doubao-nobel-controlled-radical-polymerization-atrp-skill](https://github.com/haibo18/doubao-nobel-controlled-radical-polymerization-atrp-skill) |
 | 2026-12-05 21:09 | Physics | Fluctuation theorems in non-equilibrium statistical mechanics: Jarzynski equality, Crooks theorem and time-reversal symmetry of entropy production (Gallavotti-Cohen steady-state FT) | [doubao-nobel-fluctuation-theorem-nonequilibrium-skill](https://github.com/haibo18/doubao-nobel-fluctuation-theorem-nonequilibrium-skill) |
