@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 12:09 | 文学 | 伊莎贝尔·阿连德：拉美魔幻现实主义、当代西语长篇小说、家族叙事与女性写作 | [doubao-nobel-isabel-allende-literature-skill](https://github.com/haibo18/doubao-nobel-isabel-allende-literature-skill) |
 | 2026-12-05 11:08 | 生理学或医学 | cGAS-STING 胞质 DNA 传感与 I 型干扰素先天免疫：cGAS DNA 受体、cGAMP 第二信使与 STING-TBK1-IRF3 信号 | [doubao-nobel-cgas-sting-dna-sensing-skill](https://github.com/haibo18/doubao-nobel-cgas-sting-dna-sensing-skill) |
 | 2026-12-05 10:10 | 化学 | Car-Parrinello 从头算分子动力学：密度泛函电子结构与离子—电子协同动力学模拟、扩展拉格朗日与平面波第一性原理模拟 | [doubao-nobel-car-parrinello-md-skill](https://github.com/haibo18/doubao-nobel-car-parrinello-md-skill) |
 | 2026-12-05 09:15 | 生理学或医学 | 食欲素（hypocretin/orexin）：下丘脑外侧神经肽、觉醒维持与 OX1R/OX2R 信号缺失导致的发作性睡病 | [doubao-nobel-orexin-hypocretin-wakefulness-skill](https://github.com/haibo18/doubao-nobel-orexin-hypocretin-wakefulness-skill) |
