@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 09:15 | 生理学或医学 | 食欲素（hypocretin/orexin）：下丘脑外侧神经肽、觉醒维持与 OX1R/OX2R 信号缺失导致的发作性睡病 | [doubao-nobel-orexin-hypocretin-wakefulness-skill](https://github.com/haibo18/doubao-nobel-orexin-hypocretin-wakefulness-skill) |
 | 2026-12-05 08:08 | 化学 | 高熵合金：多主元近等原子比固溶体设计、构型熵稳定化与高强高韧结构材料 | [doubao-nobel-high-entropy-alloys-skill](https://github.com/haibo18/doubao-nobel-high-entropy-alloys-skill) |
 | 2026-12-05 07:11 | 物理学 | 拓扑光子学：光子晶体与耦合谐振器中的拓扑能带、拓扑保护边缘态与抗散射单向光传输 | [doubao-nobel-topological-photonics-skill](https://github.com/haibo18/doubao-nobel-topological-photonics-skill) |
 | 2026-12-05 06:09 | 生理学或医学 | 炎症小体与焦亡：胞质先天免疫传感复合物、炎症 caspase 激活与 gasdermin D 膜孔 | [doubao-nobel-inflammasome-pyroptosis-gsdmd-skill](https://github.com/haibo18/doubao-nobel-inflammasome-pyroptosis-gsdmd-skill) |
