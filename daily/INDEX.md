@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 19:10 | 和平 | 《残疾人权利公约》（CRPD）：从慈善客体到权利主体的范式转变、不歧视、合理便利、无障碍、独立生活与包容性监测 | [doubao-nobel-disability-rights-convention-skill](https://github.com/haibo18/doubao-nobel-disability-rights-convention-skill) |
 | 2026-12-05 18:09 | 文学 | 米尔恰·克尔特雷斯库：罗马尼亚后现代诗歌与小说、《耀眼》三部曲、梦境—幻象散文与中欧文学谱系 | [doubao-nobel-mircea-cartarescu-literature-skill](https://github.com/haibo18/doubao-nobel-mircea-cartarescu-literature-skill) |
 | 2026-12-05 17:08 | 生理学或医学 | 光学相干断层扫描（OCT）：低相干干涉、微米级组织横截面成像与视网膜/心血管诊断 | [doubao-nobel-optical-coherence-tomography-skill](https://github.com/haibo18/doubao-nobel-optical-coherence-tomography-skill) |
 | 2026-12-05 16:08 | 化学 | 蛋白质中的长程电子转移：蛋白折叠介导的电子隧穿、距离—速率衰减与 Tyr/Trp 空穴跳跃 | [doubao-nobel-protein-electron-transfer-skill](https://github.com/haibo18/doubao-nobel-protein-electron-transfer-skill) |
