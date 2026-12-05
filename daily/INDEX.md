@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 01:09 | 和平 | 《禁止生物武器公约》（BWC）：一整类大规模杀伤性武器的普遍禁止、建立信任措施与停滞的核查议定书进程 | [doubao-nobel-biological-weapons-convention-skill](https://github.com/haibo18/doubao-nobel-biological-weapons-convention-skill) |
 | 2026-12-06 00:09 | 文学 | 卡尔·奥韦·克瑙斯高：挪威自传体小说、《我的战斗》六卷与日常经验的文学书写 | [doubao-nobel-knausgaard-literature-skill](https://github.com/haibo18/doubao-nobel-knausgaard-literature-skill) |
 | 2026-12-05 23:09 | 生理学或医学 | 内质网未折叠蛋白反应（UPR）与 ER 应激信号通路：IRE1/XBP1、PERK-eIF2α、ATF6 分支与蛋白折叠质控 | [doubao-nobel-unfolded-protein-response-er-stress-skill](https://github.com/haibo18/doubao-nobel-unfolded-protein-response-er-stress-skill) |
 | 2026-12-05 22:11 | 化学 | 可逆失活自由基聚合（RDRP）与原子转移自由基聚合（ATRP）：活性/休眠可逆平衡、可控分子量、窄分散度与定制大分子结构（NMP、RAFT 方法家族） | [doubao-nobel-controlled-radical-polymerization-atrp-skill](https://github.com/haibo18/doubao-nobel-controlled-radical-polymerization-atrp-skill) |
