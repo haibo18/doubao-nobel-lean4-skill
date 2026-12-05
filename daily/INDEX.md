@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 08:08 | 化学 | 高熵合金：多主元近等原子比固溶体设计、构型熵稳定化与高强高韧结构材料 | [doubao-nobel-high-entropy-alloys-skill](https://github.com/haibo18/doubao-nobel-high-entropy-alloys-skill) |
 | 2026-12-05 07:11 | 物理学 | 拓扑光子学：光子晶体与耦合谐振器中的拓扑能带、拓扑保护边缘态与抗散射单向光传输 | [doubao-nobel-topological-photonics-skill](https://github.com/haibo18/doubao-nobel-topological-photonics-skill) |
 | 2026-12-05 06:09 | 生理学或医学 | 炎症小体与焦亡：胞质先天免疫传感复合物、炎症 caspase 激活与 gasdermin D 膜孔 | [doubao-nobel-inflammasome-pyroptosis-gsdmd-skill](https://github.com/haibo18/doubao-nobel-inflammasome-pyroptosis-gsdmd-skill) |
 | 2026-12-05 05:10 | 化学 | PROTAC 靶向蛋白降解：异双功能降解剂招募 E3 泛素连接酶清除致病蛋白 | [doubao-nobel-protac-targeted-protein-degradation-skill](https://github.com/haibo18/doubao-nobel-protac-targeted-protein-degradation-skill) |
