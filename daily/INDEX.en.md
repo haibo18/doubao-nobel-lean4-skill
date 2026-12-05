@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-05 08:08 | Chemistry | High-entropy alloys: multi-principal near-equiatomic solid-solution design, configurational-entropy stabilization and strong-ductile structural materials | [doubao-nobel-high-entropy-alloys-skill](https://github.com/haibo18/doubao-nobel-high-entropy-alloys-skill) |
 | 2026-12-05 07:11 | Physics | Topological photonics: topological bands and topologically protected edge states in photonic crystals and coupled resonators | [doubao-nobel-topological-photonics-skill](https://github.com/haibo18/doubao-nobel-topological-photonics-skill) |
 | 2026-12-05 06:09 | Physiology or Medicine | Inflammasomes and pyroptosis: cytosolic innate-immune sensor complexes, inflammatory caspase activation and gasdermin D membrane pores | [doubao-nobel-inflammasome-pyroptosis-gsdmd-skill](https://github.com/haibo18/doubao-nobel-inflammasome-pyroptosis-gsdmd-skill) |
 | 2026-12-05 05:10 | Chemistry | PROTAC targeted protein degradation: heterobifunctional degraders recruiting E3 ubiquitin ligases to destroy disease-causing proteins | [doubao-nobel-protac-targeted-protein-degradation-skill](https://github.com/haibo18/doubao-nobel-protac-targeted-protein-degradation-skill) |
