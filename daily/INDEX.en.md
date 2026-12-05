@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-05 10:10 | Chemistry | Car-Parrinello ab initio molecular dynamics: unified DFT electronic structure, extended-Lagrangian coupled ion-electron dynamics and plane-wave first-principles simulation | [doubao-nobel-car-parrinello-md-skill](https://github.com/haibo18/doubao-nobel-car-parrinello-md-skill) |
 | 2026-12-05 09:15 | Physiology or Medicine | Orexin (hypocretin): lateral hypothalamic neuropeptides, wakefulness maintenance and OX1R/OX2R signaling deficiency in narcolepsy | [doubao-nobel-orexin-hypocretin-wakefulness-skill](https://github.com/haibo18/doubao-nobel-orexin-hypocretin-wakefulness-skill) |
 | 2026-12-05 08:08 | Chemistry | High-entropy alloys: multi-principal near-equiatomic solid-solution design, configurational-entropy stabilization and strong-ductile structural materials | [doubao-nobel-high-entropy-alloys-skill](https://github.com/haibo18/doubao-nobel-high-entropy-alloys-skill) |
 | 2026-12-05 07:11 | Physics | Topological photonics: topological bands and topologically protected edge states in photonic crystals and coupled resonators | [doubao-nobel-topological-photonics-skill](https://github.com/haibo18/doubao-nobel-topological-photonics-skill) |
