@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-06 03:11 | Physics | Experimental observation of the quantum anomalous Hall effect (QAHE): zero-field quantized Hall-resistance plateau and chiral edge transport in magnetic topological-insulator films | [doubao-nobel-quantum-anomalous-hall-effect-skill](https://github.com/haibo18/doubao-nobel-quantum-anomalous-hall-effect-skill) |
 | 2026-12-06 02:09 | Economics | Natural capital and biodiversity economics: the Dasgupta inclusive-wealth accounting framework — natural capital stocks, progress measures beyond GDP and sustainability judgement | [doubao-nobel-natural-capital-biodiversity-economics-skill](https://github.com/haibo18/doubao-nobel-natural-capital-biodiversity-economics-skill) |
 | 2026-12-06 01:09 | Peace | Biological Weapons Convention (BWC): universal ban on an entire WMD category, confidence-building measures and the stalled verification protocol process | [doubao-nobel-biological-weapons-convention-skill](https://github.com/haibo18/doubao-nobel-biological-weapons-convention-skill) |
 | 2026-12-06 00:09 | Literature | Karl Ove Knausgård: Norwegian autobiographical fiction, the My Struggle cycle and the literary writing of ordinary experience | [doubao-nobel-knausgaard-literature-skill](https://github.com/haibo18/doubao-nobel-knausgaard-literature-skill) |
