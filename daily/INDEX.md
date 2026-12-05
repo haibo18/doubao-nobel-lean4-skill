@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 21:09 | 物理学 | 非平衡统计力学涨落定理：Jarzynski 等式、Crooks 定理与熵产生的时间反演对称（Gallavotti-Cohen 稳态涨落定理） | [doubao-nobel-fluctuation-theorem-nonequilibrium-skill](https://github.com/haibo18/doubao-nobel-fluctuation-theorem-nonequilibrium-skill) |
 | 2026-12-05 20:09 | 经济学 | 差异化产品需求结构估计与实证产业组织（Berry–Levinsohn–Pakes, BLP 模型）：随机参数离散选择、寡头供给侧均衡与反事实政策/并购分析 | [doubao-nobel-blp-differentiated-products-demand-skill](https://github.com/haibo18/doubao-nobel-blp-differentiated-products-demand-skill) |
 | 2026-12-05 19:10 | 和平 | 《残疾人权利公约》（CRPD）：从慈善客体到权利主体的范式转变、不歧视、合理便利、无障碍、独立生活与包容性监测 | [doubao-nobel-disability-rights-convention-skill](https://github.com/haibo18/doubao-nobel-disability-rights-convention-skill) |
 | 2026-12-05 18:09 | 文学 | 米尔恰·克尔特雷斯库：罗马尼亚后现代诗歌与小说、《耀眼》三部曲、梦境—幻象散文与中欧文学谱系 | [doubao-nobel-mircea-cartarescu-literature-skill](https://github.com/haibo18/doubao-nobel-mircea-cartarescu-literature-skill) |
@@ -38,7 +39,7 @@
 | 2026-12-04 11:08 | 化学 | 碳氢键（C–H）活化与选择性官能化：导向金属催化、卡宾插入与自由基策略、后期分子编辑 | [doubao-nobel-ch-bond-activation-skill](https://github.com/haibo18/doubao-nobel-ch-bond-activation-skill) |
 | 2026-12-04 10:09 | 物理学 | 铁基高温超导与非常规超导电性：2008 年第二个高温超导家族、自旋涨落配对与 s± 序参数 | [doubao-nobel-iron-based-superconductivity-skill](https://github.com/haibo18/doubao-nobel-iron-based-superconductivity-skill) |
 | 2026-12-04 09:10 | 生理学或医学 | 肠道微生物组与宿主代谢/免疫互作：无菌动物模型、能量收割、短链脂肪酸与微生态干预 | [doubao-nobel-gut-microbiome-host-metabolism-skill](https://github.com/haibo18/doubao-nobel-gut-microbiome-host-metabolism-skill) |
-| 2026-12-04 08:08 | 化学 | 温和条件氮气活化与人工固氮合成氨：均相金属配合物、多相氢化物/载体催化与电化学/光化学固氮 | [doubao-nobel-nitrogen-fixation-ammonia-skill](https://github.com/haibo18/doubao-nobel-nitrogen-fixation-ammonia-skill) |
+| 2026-12-04 08:08 | 化学 | 温和条件氮气活化与人工固氮合成氨：均相金属配合物、多相氢化物/载体催化与电化学/光化学固氮 | [doubao-nobel-nitrogen-fixation-ammonia-skill](https://github.com/haibo18/doubao-nitrogen-fixation-ammonia-skill) |
 | 2026-12-04 07:08 | 物理学 | 时间晶体：时间平移对称性自发破缺、周期驱动多体局域化系统中的离散时间晶体与量子模拟 | [doubao-nobel-time-crystal-skill](https://github.com/haibo18/doubao-nobel-time-crystal-skill) |
 | 2026-12-04 06:08 | 生理学或医学 | Nav1.7（SCN9A）电压门控钠通道与疼痛感知：人类遗传学、伤害性神经元兴奋性与镇痛靶点 | [doubao-nobel-nav17-pain-sodium-channel-skill](https://github.com/haibo18/doubao-nobel-nav17-pain-sodium-channel-skill) |
 | 2026-12-04 05:09 | 化学 | 生物分子凝聚体与细胞内液-液相分离：无膜细胞器、多价相互作用与疾病关联 | [doubao-nobel-biomolecular-condensates-skill](https://github.com/haibo18/doubao-nobel-biomolecular-condensates-skill) |
