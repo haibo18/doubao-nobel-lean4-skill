@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 22:11 | 化学 | 可逆失活自由基聚合（RDRP）与原子转移自由基聚合（ATRP）：活性/休眠可逆平衡、可控分子量、窄分散度与定制大分子结构（NMP、RAFT 方法家族） | [doubao-nobel-controlled-radical-polymerization-atrp-skill](https://github.com/haibo18/doubao-nobel-controlled-radical-polymerization-atrp-skill) |
 | 2026-12-05 21:09 | 物理学 | 非平衡统计力学涨落定理：Jarzynski 等式、Crooks 定理与熵产生的时间反演对称（Gallavotti-Cohen 稳态涨落定理） | [doubao-nobel-fluctuation-theorem-nonequilibrium-skill](https://github.com/haibo18/doubao-nobel-fluctuation-theorem-nonequilibrium-skill) |
 | 2026-12-05 20:09 | 经济学 | 差异化产品需求结构估计与实证产业组织（Berry–Levinsohn–Pakes, BLP 模型）：随机参数离散选择、寡头供给侧均衡与反事实政策/并购分析 | [doubao-nobel-blp-differentiated-products-demand-skill](https://github.com/haibo18/doubao-nobel-blp-differentiated-products-demand-skill) |
 | 2026-12-05 19:10 | 和平 | 《残疾人权利公约》（CRPD）：从慈善客体到权利主体的范式转变、不歧视、合理便利、无障碍、独立生活与包容性监测 | [doubao-nobel-disability-rights-convention-skill](https://github.com/haibo18/doubao-nobel-disability-rights-convention-skill) |
