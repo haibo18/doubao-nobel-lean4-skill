@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-05 20:09 | Economics | Structural demand estimation for differentiated products and empirical industrial organization (Berry–Levinsohn–Pakes, BLP model): random-coefficient discrete choice, oligopolistic supply-side equilibrium and counterfactual policy/merger analysis | [doubao-nobel-blp-differentiated-products-demand-skill](https://github.com/haibo18/doubao-nobel-blp-differentiated-products-demand-skill) |
 | 2026-12-05 19:10 | Peace | Convention on the Rights of Persons with Disabilities (CRPD): paradigm shift from charity objects to rights holders, non-discrimination, reasonable accommodation, accessibility, independent living and inclusive monitoring | [doubao-nobel-disability-rights-convention-skill](https://github.com/haibo18/doubao-nobel-disability-rights-convention-skill) |
 | 2026-12-05 18:09 | Literature | Mircea Cărtărescu: Romanian postmodern poetry and fiction, the Blinding trilogy, dream-visionary prose and the Central European literary lineage | [doubao-nobel-mircea-cartarescu-literature-skill](https://github.com/haibo18/doubao-nobel-mircea-cartarescu-literature-skill) |
 | 2026-12-05 17:08 | Physiology or Medicine | Optical coherence tomography (OCT): low-coherence interferometry, micron-resolution cross-sectional tissue imaging and retinal/cardiovascular diagnostics | [doubao-nobel-optical-coherence-tomography-skill](https://github.com/haibo18/doubao-nobel-optical-coherence-tomography-skill) |
