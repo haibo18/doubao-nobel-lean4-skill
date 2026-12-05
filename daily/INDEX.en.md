@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-06 04:08 | Chemistry | Nanozymes: intrinsic enzyme-like catalytic activity of inorganic nanomaterials, enzyme-like kinetics and biosensing/therapeutic/environmental applications | [doubao-nobel-nanozyme-skill](https://github.com/haibo18/doubao-nobel-nanozyme-skill) |
 | 2026-12-06 03:11 | Physics | Experimental observation of the quantum anomalous Hall effect (QAHE): zero-field quantized Hall-resistance plateau and chiral edge transport in magnetic topological-insulator films | [doubao-nobel-quantum-anomalous-hall-effect-skill](https://github.com/haibo18/doubao-nobel-quantum-anomalous-hall-effect-skill) |
 | 2026-12-06 02:09 | Economics | Natural capital and biodiversity economics: the Dasgupta inclusive-wealth accounting framework — natural capital stocks, progress measures beyond GDP and sustainability judgement | [doubao-nobel-natural-capital-biodiversity-economics-skill](https://github.com/haibo18/doubao-nobel-natural-capital-biodiversity-economics-skill) |
 | 2026-12-06 01:09 | Peace | Biological Weapons Convention (BWC): universal ban on an entire WMD category, confidence-building measures and the stalled verification protocol process | [doubao-nobel-biological-weapons-convention-skill](https://github.com/haibo18/doubao-nobel-biological-weapons-convention-skill) |
