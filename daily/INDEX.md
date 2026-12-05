@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 15:08 | 物理学 | 光晶格钟：魔法波长光阱、超冷中性原子、10^-18 量级时间频率标准与基本物理精密检验 | [doubao-nobel-optical-lattice-clock-skill](https://github.com/haibo18/doubao-nobel-optical-lattice-clock-skill) |
 | 2026-12-05 14:08 | 经济学 | 社会与经济网络：战略性网络形成、两两稳定、网络外部性、扩散与传染 | [doubao-nobel-social-network-economics-skill](https://github.com/haibo18/doubao-nobel-social-network-economics-skill) |
 | 2026-12-05 13:08 | 和平 | 集束弹药公约（CCM）：奥斯陆进程禁约、库存销毁、遗留弹药清理与受害者援助 | [doubao-nobel-cluster-munitions-convention-skill](https://github.com/haibo18/doubao-nobel-cluster-munitions-convention-skill) |
 | 2026-12-05 12:09 | 文学 | 伊莎贝尔·阿连德：拉美魔幻现实主义、当代西语长篇小说、家族叙事与女性写作 | [doubao-nobel-isabel-allende-literature-skill](https://github.com/haibo18/doubao-nobel-isabel-allende-literature-skill) |
