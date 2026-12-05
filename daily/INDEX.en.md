@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-05 15:08 | Physics | Optical lattice clocks: magic-wavelength traps, ultracold neutral atoms, 10^-18-level time/frequency standards and precision tests of fundamental physics | [doubao-nobel-optical-lattice-clock-skill](https://github.com/haibo18/doubao-nobel-optical-lattice-clock-skill) |
 | 2026-12-05 14:08 | Economics | Social and economic networks: strategic network formation, pairwise stability, network externalities, diffusion and contagion | [doubao-nobel-social-network-economics-skill](https://github.com/haibo18/doubao-nobel-social-network-economics-skill) |
 | 2026-12-05 13:08 | Peace | Convention on Cluster Munitions (CCM): Oslo Process ban, stockpile destruction, remnant clearance and victim assistance | [doubao-nobel-cluster-munitions-convention-skill](https://github.com/haibo18/doubao-nobel-cluster-munitions-convention-skill) |
 | 2026-12-05 12:09 | Literature | Isabel Allende: Latin American magical realism, contemporary Spanish-language fiction, family saga and women's writing | [doubao-nobel-isabel-allende-literature-skill](https://github.com/haibo18/doubao-nobel-isabel-allende-literature-skill) |
