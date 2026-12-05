@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 03:11 | 物理学 | 量子反常霍尔效应（QAHE）实验观测：零磁场下磁性拓扑绝缘体薄膜中的霍尔电阻量子化平台与手性边缘输运 | [doubao-nobel-quantum-anomalous-hall-effect-skill](https://github.com/haibo18/doubao-nobel-quantum-anomalous-hall-effect-skill) |
 | 2026-12-06 02:09 | 经济学 | 自然资本与生物多样性经济学：Dasgupta 包容性财富核算框架——自然资本存量、超越 GDP 的进步度量与可持续性判断 | [doubao-nobel-natural-capital-biodiversity-economics-skill](https://github.com/haibo18/doubao-nobel-natural-capital-biodiversity-economics-skill) |
 | 2026-12-06 01:09 | 和平 | 《禁止生物武器公约》（BWC）：一整类大规模杀伤性武器的普遍禁止、建立信任措施与停滞的核查议定书进程 | [doubao-nobel-biological-weapons-convention-skill](https://github.com/haibo18/doubao-nobel-biological-weapons-convention-skill) |
 | 2026-12-06 00:09 | 文学 | 卡尔·奥韦·克瑙斯高：挪威自传体小说、《我的战斗》六卷与日常经验的文学书写 | [doubao-nobel-knausgaard-literature-skill](https://github.com/haibo18/doubao-nobel-knausgaard-literature-skill) |
