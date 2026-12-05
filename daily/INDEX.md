@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 2026-12-06 06:08 | 文学 | 阿米塔夫·高希：印度英语小说与非虚构，殖民史、海洋贸易、迁徙离散与气候叙事 | [doubao-nobel-amitav-ghosh-literature-skill](https://github.com/haibo18/doubao-nobel-amitav-ghosh-literature-skill) |
 | 2026-12-06 05:09 | 生理学或医学 | 棕色脂肪组织与适应性产热：UCP1 线粒体内膜解偶联产热、米色脂肪招募与糖脂代谢/能量平衡 | [doubao-nobel-brown-adipose-thermogenesis-skill](https://github.com/haibo18/doubao-nobel-brown-adipose-thermogenesis-skill) |
-| 2026-12-06 04:08 | 化学 | 纳米酶（nanozyme）：无机纳米材料的本征酶样催化活性、类酶动力学与生物传感/治疗/环境应用 | [doubao-nobel-nanozyme-skill](https://github.com/haibo18/doubao-nanozyme-skill) |
+| 2026-12-06 04:08 | 化学 | 纳米酶（nanozyme）：无机纳米材料的本征酶样催化活性、类酶动力学与生物传感/治疗/环境应用 | [doubao-nobel-nanozyme-skill](https://github.com/haibo18/doubao-nobel-nanozyme-skill) |
 | 2026-12-06 03:11 | 物理学 | 量子反常霍尔效应（QAHE）实验观测：零磁场下磁性拓扑绝缘体薄膜中的霍尔电阻量子化平台与手性边缘输运 | [doubao-nobel-quantum-anomalous-hall-effect-skill](https://github.com/haibo18/doubao-nobel-quantum-anomalous-hall-effect-skill) |
 | 2026-12-06 02:09 | 经济学 | 自然资本与生物多样性经济学：Dasgupta 包容性财富核算框架——自然资本存量、超越 GDP 的进步度量与可持续性判断 | [doubao-nobel-natural-capital-biodiversity-economics-skill](https://github.com/haibo18/doubao-nobel-natural-capital-biodiversity-economics-skill) |
 | 2026-12-06 01:09 | 和平 | 《禁止生物武器公约》（BWC）：一整类大规模杀伤性武器的普遍禁止、建立信任措施与停滞的核查议定书进程 | [doubao-nobel-biological-weapons-convention-skill](https://github.com/haibo18/doubao-nobel-biological-weapons-convention-skill) |
@@ -48,7 +48,7 @@
 | 2026-12-04 11:08 | 化学 | 碳氢键（C–H）活化与选择性官能化：导向金属催化、卡宾插入与自由基策略、后期分子编辑 | [doubao-nobel-ch-bond-activation-skill](https://github.com/haibo18/doubao-nobel-ch-bond-activation-skill) |
 | 2026-12-04 10:09 | 物理学 | 铁基高温超导与非常规超导电性：2008 年第二个高温超导家族、自旋涨落配对与 s± 序参数 | [doubao-nobel-iron-based-superconductivity-skill](https://github.com/haibo18/doubao-nobel-iron-based-superconductivity-skill) |
 | 2026-12-04 09:10 | 生理学或医学 | 肠道微生物组与宿主代谢/免疫互作：无菌动物模型、能量收割、短链脂肪酸与微生态干预 | [doubao-nobel-gut-microbiome-host-metabolism-skill](https://github.com/haibo18/doubao-nobel-gut-microbiome-host-metabolism-skill) |
-| 2026-12-04 08:08 | 化学 | 温和条件氮气活化与人工固氮合成氨：均相金属配合物、多相氢化物/载体催化与电化学/光化学固氮 | [doubao-nobel-nitrogen-fixation-ammonia-skill](https://github.com/haibo18/doubao-nitrogen-fixation-ammonia-skill) |
+| 2026-12-04 08:08 | 化学 | 温和条件氮气活化与人工固氮合成氨：均相金属配合物、多相氢化物/载体催化与电化学/光化学固氮 | [doubao-nobel-nitrogen-fixation-ammonia-skill](https://github.com/haibo18/doubao-nobel-nitrogen-fixation-ammonia-skill) |
 | 2026-12-04 07:08 | 物理学 | 时间晶体：时间平移对称性自发破缺、周期驱动多体局域化系统中的离散时间晶体与量子模拟 | [doubao-nobel-time-crystal-skill](https://github.com/haibo18/doubao-nobel-time-crystal-skill) |
 | 2026-12-04 06:08 | 生理学或医学 | Nav1.7（SCN9A）电压门控钠通道与疼痛感知：人类遗传学、伤害性神经元兴奋性与镇痛靶点 | [doubao-nobel-nav17-pain-sodium-channel-skill](https://github.com/haibo18/doubao-nobel-nav17-pain-sodium-channel-skill) |
 | 2026-12-04 05:09 | 化学 | 生物分子凝聚体与细胞内液-液相分离：无膜细胞器、多价相互作用与疾病关联 | [doubao-nobel-biomolecular-condensates-skill](https://github.com/haibo18/doubao-nobel-biomolecular-condensates-skill) |
