@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-05 14:08 | Economics | Social and economic networks: strategic network formation, pairwise stability, network externalities, diffusion and contagion | [doubao-nobel-social-network-economics-skill](https://github.com/haibo18/doubao-nobel-social-network-economics-skill) |
 | 2026-12-05 13:08 | Peace | Convention on Cluster Munitions (CCM): Oslo Process ban, stockpile destruction, remnant clearance and victim assistance | [doubao-nobel-cluster-munitions-convention-skill](https://github.com/haibo18/doubao-nobel-cluster-munitions-convention-skill) |
 | 2026-12-05 12:09 | Literature | Isabel Allende: Latin American magical realism, contemporary Spanish-language fiction, family saga and women's writing | [doubao-nobel-isabel-allende-literature-skill](https://github.com/haibo18/doubao-nobel-isabel-allende-literature-skill) |
 | 2026-12-05 11:08 | Physiology or Medicine | cGAS-STING cytosolic DNA sensing and type-I-interferon innate immunity: cGAS DNA sensor, cGAMP second messenger and STING-TBK1-IRF3 signaling | [doubao-nobel-cgas-sting-dna-sensing-skill](https://github.com/haibo18/doubao-nobel-cgas-sting-dna-sensing-skill) |
