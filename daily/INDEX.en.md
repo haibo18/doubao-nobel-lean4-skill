@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-05 12:09 | Literature | Isabel Allende: Latin American magical realism, contemporary Spanish-language fiction, family saga and women's writing | [doubao-nobel-isabel-allende-literature-skill](https://github.com/haibo18/doubao-nobel-isabel-allende-literature-skill) |
 | 2026-12-05 11:08 | Physiology or Medicine | cGAS-STING cytosolic DNA sensing and type-I-interferon innate immunity: cGAS DNA sensor, cGAMP second messenger and STING-TBK1-IRF3 signaling | [doubao-nobel-cgas-sting-dna-sensing-skill](https://github.com/haibo18/doubao-nobel-cgas-sting-dna-sensing-skill) |
 | 2026-12-05 10:10 | Chemistry | Car-Parrinello ab initio molecular dynamics: unified DFT electronic structure, extended-Lagrangian coupled ion-electron dynamics and plane-wave first-principles simulation | [doubao-nobel-car-parrinello-md-skill](https://github.com/haibo18/doubao-nobel-car-parrinello-md-skill) |
 | 2026-12-05 09:15 | Physiology or Medicine | Orexin (hypocretin): lateral hypothalamic neuropeptides, wakefulness maintenance and OX1R/OX2R signaling deficiency in narcolepsy | [doubao-nobel-orexin-hypocretin-wakefulness-skill](https://github.com/haibo18/doubao-nobel-orexin-hypocretin-wakefulness-skill) |
