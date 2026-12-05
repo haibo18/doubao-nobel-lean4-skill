@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 14:08 | 经济学 | 社会与经济网络：战略性网络形成、两两稳定、网络外部性、扩散与传染 | [doubao-nobel-social-network-economics-skill](https://github.com/haibo18/doubao-nobel-social-network-economics-skill) |
 | 2026-12-05 13:08 | 和平 | 集束弹药公约（CCM）：奥斯陆进程禁约、库存销毁、遗留弹药清理与受害者援助 | [doubao-nobel-cluster-munitions-convention-skill](https://github.com/haibo18/doubao-nobel-cluster-munitions-convention-skill) |
 | 2026-12-05 12:09 | 文学 | 伊莎贝尔·阿连德：拉美魔幻现实主义、当代西语长篇小说、家族叙事与女性写作 | [doubao-nobel-isabel-allende-literature-skill](https://github.com/haibo18/doubao-nobel-isabel-allende-literature-skill) |
 | 2026-12-05 11:08 | 生理学或医学 | cGAS-STING 胞质 DNA 传感与 I 型干扰素先天免疫：cGAS DNA 受体、cGAMP 第二信使与 STING-TBK1-IRF3 信号 | [doubao-nobel-cgas-sting-dna-sensing-skill](https://github.com/haibo18/doubao-nobel-cgas-sting-dna-sensing-skill) |
