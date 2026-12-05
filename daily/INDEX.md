@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-05 17:08 | 生理学或医学 | 光学相干断层扫描（OCT）：低相干干涉、微米级组织横截面成像与视网膜/心血管诊断 | [doubao-nobel-optical-coherence-tomography-skill](https://github.com/haibo18/doubao-nobel-optical-coherence-tomography-skill) |
 | 2026-12-05 16:08 | 化学 | 蛋白质中的长程电子转移：蛋白折叠介导的电子隧穿、距离—速率衰减与 Tyr/Trp 空穴跳跃 | [doubao-nobel-protein-electron-transfer-skill](https://github.com/haibo18/doubao-nobel-protein-electron-transfer-skill) |
 | 2026-12-05 15:08 | 物理学 | 光晶格钟：魔法波长光阱、超冷中性原子、10^-18 量级时间频率标准与基本物理精密检验 | [doubao-nobel-optical-lattice-clock-skill](https://github.com/haibo18/doubao-nobel-optical-lattice-clock-skill) |
 | 2026-12-05 14:08 | 经济学 | 社会与经济网络：战略性网络形成、两两稳定、网络外部性、扩散与传染 | [doubao-nobel-social-network-economics-skill](https://github.com/haibo18/doubao-nobel-social-network-economics-skill) |
