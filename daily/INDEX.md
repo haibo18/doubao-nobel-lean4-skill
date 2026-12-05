@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 07:10 | 和平 | 《武器贸易条约》（ATT）：常规武器及弹药/零部件跨境转让规制、出口人道风险评估、防转用与透明度 | [doubao-nobel-arms-trade-treaty-att-skill](https://github.com/haibo18/doubao-nobel-arms-trade-treaty-att-skill) |
 | 2026-12-06 06:08 | 文学 | 阿米塔夫·高希：印度英语小说与非虚构，殖民史、海洋贸易、迁徙离散与气候叙事 | [doubao-nobel-amitav-ghosh-literature-skill](https://github.com/haibo18/doubao-nobel-amitav-ghosh-literature-skill) |
 | 2026-12-06 05:09 | 生理学或医学 | 棕色脂肪组织与适应性产热：UCP1 线粒体内膜解偶联产热、米色脂肪招募与糖脂代谢/能量平衡 | [doubao-nobel-brown-adipose-thermogenesis-skill](https://github.com/haibo18/doubao-nobel-brown-adipose-thermogenesis-skill) |
 | 2026-12-06 04:08 | 化学 | 纳米酶（nanozyme）：无机纳米材料的本征酶样催化活性、类酶动力学与生物传感/治疗/环境应用 | [doubao-nobel-nanozyme-skill](https://github.com/haibo18/doubao-nobel-nanozyme-skill) |
