@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-06 07:10 | Peace | Arms Trade Treaty (ATT): regulating international transfers of conventional arms, ammunition and parts/components, humanitarian export risk assessment, diversion prevention and transparency | [doubao-nobel-arms-trade-treaty-att-skill](https://github.com/haibo18/doubao-nobel-arms-trade-treaty-att-skill) |
 | 2026-12-06 06:08 | Literature | Amitav Ghosh: Indian English-language fiction and non-fiction on colonial history, oceanic trade, migration and diaspora, and climate narrative | [doubao-nobel-amitav-ghosh-literature-skill](https://github.com/haibo18/doubao-nobel-amitav-ghosh-literature-skill) |
 | 2026-12-06 05:09 | Physiology or Medicine | Brown adipose tissue and adaptive thermogenesis: UCP1 mitochondrial inner-membrane uncoupling, beige-fat recruitment and glucose/lipid homeostasis and energy balance | [doubao-nobel-brown-adipose-thermogenesis-skill](https://github.com/haibo18/doubao-nobel-brown-adipose-thermogenesis-skill) |
 | 2026-12-06 04:08 | Chemistry | Nanozymes: intrinsic enzyme-like catalytic activity of inorganic nanomaterials, enzyme-like kinetics and biosensing/therapeutic/environmental applications | [doubao-nobel-nanozyme-skill](https://github.com/haibo18/doubao-nobel-nanozyme-skill) |
