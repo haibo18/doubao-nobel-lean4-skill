@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 15:08 | 文学 | 牙买加·琴凯德（Jamaica Kincaid）：后殖民岛屿书写、母女关系与加勒比离散经验，自传化第一人称声音与殖民结构批评 | [doubao-nobel-jamaica-kincaid-literature-skill](https://github.com/haibo18/doubao-nobel-jamaica-kincaid-literature-skill) |
 | 2026-12-06 14:08 | 生理学或医学 | 细胞外囊泡（外泌体）作为细胞间通讯载体：蛋白/脂质/核酸穿梭、MVB 生成与靶向摄取、液体活检与无细胞治疗 | [doubao-nobel-extracellular-vesicles-exosomes-skill](https://github.com/haibo18/doubao-nobel-extracellular-vesicles-exosomes-skill) |
 | 2026-12-06 13:08 | 化学 | 离子液体（室温熔盐）：可设计离子型溶剂与电解质——阳离子–阴离子组合调控、低熔点设计及绿色化学、电化学、分离萃取与催化应用 | [doubao-nobel-ionic-liquids-skill](https://github.com/haibo18/doubao-nobel-ionic-liquids-skill) |
 | 2026-12-06 12:10 | 物理学 | 缪子反常磁矩（g−2）精密测量与超出标准模型新物理：存储环回旋进动、高精度磁场/频率测量与强子真空极化理论对照 | [doubao-nobel-muon-g2-anomalous-magnetic-moment-skill](https://github.com/haibo18/doubao-nobel-muon-g2-anomalous-magnetic-moment-skill) |
