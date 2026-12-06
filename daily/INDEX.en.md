@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-06 14:08 | Physiology or Medicine | Extracellular vesicles (exosomes) as intercellular communication carriers: shuttling proteins/lipids/nucleic acids, MVB biogenesis and targeted uptake, liquid biopsy and cell-free therapy | [doubao-nobel-extracellular-vesicles-exosomes-skill](https://github.com/haibo18/doubao-nobel-extracellular-vesicles-exosomes-skill) |
 | 2026-12-06 13:08 | Chemistry | Ionic liquids (room-temperature molten salts): designer ionic solvents and electrolytes — cation–anion tuning, low-melting-point design, and applications in green chemistry, electrochemistry, separation and catalysis | [doubao-nobel-ionic-liquids-skill](https://github.com/haibo18/doubao-nobel-ionic-liquids-skill) |
 | 2026-12-06 12:10 | Physics | Muon anomalous magnetic moment (g−2) precision measurement and probes of physics beyond the Standard Model: storage-ring precession, high-precision field and frequency measurement, and comparison with hadronic vacuum polarization theory | [doubao-nobel-muon-g2-anomalous-magnetic-moment-skill](https://github.com/haibo18/doubao-nobel-muon-g2-anomalous-magnetic-moment-skill) |
 | 2026-12-06 11:08 | Physiology or Medicine | Glymphatic system and brain interstitial waste clearance: perivascular CSF–ISF bulk flow, astrocytic AQP4 water channels, sleep-driven clearance of amyloid-beta and other metabolites | [doubao-nobel-glymphatic-brain-waste-clearance-skill](https://github.com/haibo18/doubao-nobel-glymphatic-brain-waste-clearance-skill) |
