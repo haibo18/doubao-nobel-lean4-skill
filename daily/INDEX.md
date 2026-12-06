@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-07 03:10 | 文学 | 杰拉尔德·穆南（Gerald Murnane）：澳大利亚内省联想式实验小说，记忆、感知、身份与郊野景观书写，小说/自传/散文边界融合，《平原》《边境地区》，2018 总理文学奖小说奖、2026 AO 勋章 | [doubao-nobel-gerald-murnane-literature-skill](https://github.com/haibo18/doubao-nobel-gerald-murnane-literature-skill) |
 | 2026-12-07 02:10 | 生理学或医学 | 铁死亡（ferroptosis）：铁依赖脂质过氧化介导的调节性细胞死亡，system xc-/GSH-GPX4 抗氧化轴、PUFA-磷脂过氧化与不稳定铁催化，肿瘤诱导死亡与神经退行/缺血再灌注保护靶点（Dixon / Stockwell / Conrad / Yang） | [doubao-nobel-ferroptosis-iron-lipid-peroxidation-skill](https://github.com/haibo18/doubao-nobel-ferroptosis-iron-lipid-peroxidation-skill) |
 | 2026-12-07 01:10 | 化学 | 聚糖（碳水化合物）合成化学与糖组学：自动化固相聚糖组装、化学酶法合成与糖芯片，聚糖介导的识别、免疫与糖抗原疫苗/糖工程抗体开发（Seeberger / Wong） | [doubao-nobel-glycan-synthesis-glycomics-skill](https://github.com/haibo18/doubao-nobel-glycan-synthesis-glycomics-skill) |
 | 2026-12-07 00:08 | 物理学 | 磁斯格明子与拓扑自旋织构：DMI 稳定的手性磁涡旋、量子化拓扑数、电流驱动动力学与赛道自旋电子学（Bogdanov–Yablonskii / Rößler–Bogdanov–Pfleiderer / Mühlbauer–Pfleiderer / Heinze / Woo–Kläui–Beach） | [doubao-nobel-magnetic-skyrmion-topological-spin-texture-skill](https://github.com/haibo18/doubao-nobel-magnetic-skyrmion-topological-spin-texture-skill) |
