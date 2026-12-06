@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 21:09 | 文学 | 克里斯蒂娜·里韦拉·加尔萨（Cristina Rivera Garza）：墨西哥实验小说、诗歌与回忆录，女性谋杀与创伤记忆、性别与边境写作，2024 普利策回忆录/自传奖 | [doubao-nobel-cristina-rivera-garza-literature-skill](https://github.com/haibo18/doubao-nobel-cristina-rivera-garza-literature-skill) |
 | 2026-12-06 20:08 | 生理学或医学 | 胎儿→成人血红蛋白发育开关与 BCL11A 主抑制因子：γ-珠蛋白启动子直接抑制、红系特异性 +58 增强子与镰状细胞病/β地中海贫血治疗靶点 | [doubao-nobel-fetal-adult-hemoglobin-switch-bcl11a-skill](https://github.com/haibo18/doubao-nobel-fetal-adult-hemoglobin-switch-bcl11a-skill) |
 | 2026-12-06 19:09 | 化学 | 分子伴侣介导的蛋白折叠：Hsp70/DnaK 与 GroEL–GroES 伴侣素 ATP 依赖折叠机器、防聚集与错误折叠疾病 | [doubao-nobel-molecular-chaperone-protein-folding-skill](https://github.com/haibo18/doubao-nobel-molecular-chaperone-protein-folding-skill) |
 | 2026-12-06 18:08 | 物理学 | Rydberg 中性原子阵列可编程量子模拟器：光镊确定性装配、Rydberg 阻塞长程相互作用与可重构多体量子自旋模型 | [doubao-nobel-rydberg-atom-array-quantum-simulator-skill](https://github.com/haibo18/doubao-nobel-rydberg-atom-array-quantum-simulator-skill) |
