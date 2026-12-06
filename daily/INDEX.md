@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-07 01:10 | 化学 | 聚糖（碳水化合物）合成化学与糖组学：自动化固相聚糖组装、化学酶法合成与糖芯片，聚糖介导的识别、免疫与糖抗原疫苗/糖工程抗体开发（Seeberger / Wong） | [doubao-nobel-glycan-synthesis-glycomics-skill](https://github.com/haibo18/doubao-nobel-glycan-synthesis-glycomics-skill) |
 | 2026-12-07 00:08 | 物理学 | 磁斯格明子与拓扑自旋织构：DMI 稳定的手性磁涡旋、量子化拓扑数、电流驱动动力学与赛道自旋电子学（Bogdanov–Yablonskii / Rößler–Bogdanov–Pfleiderer / Mühlbauer–Pfleiderer / Heinze / Woo–Kläui–Beach） | [doubao-nobel-magnetic-skyrmion-topological-spin-texture-skill](https://github.com/haibo18/doubao-nobel-magnetic-skyrmion-topological-spin-texture-skill) |
 | 2026-12-06 23:08 | 经济学 | 企业管理实践的测量与实证经济学：World Management Survey 管理评分体系、目标/监控/激励实践与企业生产率/盈利/存活率关联，竞争、家族治理、人力资本与信息摩擦对管理差异的解释（Bloom–Van Reenen–Sadun） | [doubao-nobel-management-practices-firm-productivity-wms-skill](https://github.com/haibo18/doubao-nobel-management-practices-firm-productivity-wms-skill) |
 | 2026-12-06 22:08 | 和平 | 新闻自由与记者安全保护：CPJ/RSF 国际倡导、记者遇害与监禁记录、有罪不罚对抗及表达自由国际法框架（安理会 2222(2015) 号决议、UDHR/ICCPR 第 19 条） | [doubao-nobel-press-freedom-journalist-safety-skill](https://github.com/haibo18/doubao-nobel-press-freedom-journalist-safety-skill) |
