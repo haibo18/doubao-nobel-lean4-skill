@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 20:08 | 生理学或医学 | 胎儿→成人血红蛋白发育开关与 BCL11A 主抑制因子：γ-珠蛋白启动子直接抑制、红系特异性 +58 增强子与镰状细胞病/β地中海贫血治疗靶点 | [doubao-nobel-fetal-adult-hemoglobin-switch-bcl11a-skill](https://github.com/haibo18/doubao-nobel-fetal-adult-hemoglobin-switch-bcl11a-skill) |
 | 2026-12-06 19:09 | 化学 | 分子伴侣介导的蛋白折叠：Hsp70/DnaK 与 GroEL–GroES 伴侣素 ATP 依赖折叠机器、防聚集与错误折叠疾病 | [doubao-nobel-molecular-chaperone-protein-folding-skill](https://github.com/haibo18/doubao-nobel-molecular-chaperone-protein-folding-skill) |
 | 2026-12-06 18:08 | 物理学 | Rydberg 中性原子阵列可编程量子模拟器：光镊确定性装配、Rydberg 阻塞长程相互作用与可重构多体量子自旋模型 | [doubao-nobel-rydberg-atom-array-quantum-simulator-skill](https://github.com/haibo18/doubao-nobel-rydberg-atom-array-quantum-simulator-skill) |
 | 2026-12-06 17:09 | 经济学 | 异质性主体新凯恩斯（HANK）宏观模型：未保险收入风险、流动性分层资产与家庭 MPC 分布下的货币政策传导 | [doubao-nobel-heterogeneous-agent-hank-macro-skill](https://github.com/haibo18/doubao-nobel-heterogeneous-agent-hank-macro-skill) |
