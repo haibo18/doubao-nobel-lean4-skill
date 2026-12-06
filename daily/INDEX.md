@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 12:10 | 物理学 | 缪子反常磁矩（g−2）精密测量与超出标准模型新物理：存储环回旋进动、高精度磁场/频率测量与强子真空极化理论对照 | [doubao-nobel-muon-g2-anomalous-magnetic-moment-skill](https://github.com/haibo18/doubao-nobel-muon-g2-anomalous-magnetic-moment-skill) |
 | 2026-12-06 11:08 | 生理学或医学 | 类淋巴系统（glymphatic）与脑间质废物清除：血管周 CSF–ISF 对流、星形胶质 AQP4 水通道、睡眠驱动的 β 淀粉样蛋白等代谢物清除 | [doubao-nobel-glymphatic-brain-waste-clearance-skill](https://github.com/haibo18/doubao-nobel-glymphatic-brain-waste-clearance-skill) |
 | 2026-12-06 10:11 | 化学 | 天然化学连接（NCL）与化学蛋白质合成：未保护肽段化学选择性连接、硫酯中间体与 S→N 酰基转移、连接-脱硫及定点糖肽/泛素/环肽合成 | [doubao-nobel-native-chemical-ligation-skill](https://github.com/haibo18/doubao-nobel-native-chemical-ligation-skill) |
 | 2026-12-06 09:12 | 物理学 | 惯性约束聚变与实验室聚变点火（NIF）：间接驱动 ICF、燃烧等离子体、alpha 加热与靶丸内爆增益 | [doubao-nobel-icf-fusion-ignition-nif-skill](https://github.com/haibo18/doubao-nobel-icf-fusion-ignition-nif-skill) |
