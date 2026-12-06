@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-06 16:09 | Peace | Explosive Remnants of War (ERW) and CCW Protocol V: clearance, record-keeping, risk education and assistance for post-conflict UXO and abandoned ordnance | [doubao-nobel-erw-ccw-protocol-v-skill](https://github.com/haibo18/doubao-nobel-erw-ccw-protocol-v-skill) |
 | 2026-12-06 15:08 | Literature | Jamaica Kincaid: postcolonial island writing, mother–daughter bonds and Caribbean diasporic experience, autobiographical first-person voice and critique of colonial structure | [doubao-nobel-jamaica-kincaid-literature-skill](https://github.com/haibo18/doubao-nobel-jamaica-kincaid-literature-skill) |
 | 2026-12-06 14:08 | Physiology or Medicine | Extracellular vesicles (exosomes) as intercellular communication carriers: shuttling proteins/lipids/nucleic acids, MVB biogenesis and targeted uptake, liquid biopsy and cell-free therapy | [doubao-nobel-extracellular-vesicles-exosomes-skill](https://github.com/haibo18/doubao-nobel-extracellular-vesicles-exosomes-skill) |
 | 2026-12-06 13:08 | Chemistry | Ionic liquids (room-temperature molten salts): designer ionic solvents and electrolytes — cation–anion tuning, low-melting-point design, and applications in green chemistry, electrochemistry, separation and catalysis | [doubao-nobel-ionic-liquids-skill](https://github.com/haibo18/doubao-nobel-ionic-liquids-skill) |
