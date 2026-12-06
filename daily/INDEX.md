@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 16:09 | 和平 | 战争遗留爆炸物（ERW）与 CCW 第五号议定书：战后未爆/遗弃弹药的清除、记录、风险教育与受害者援助 | [doubao-nobel-erw-ccw-protocol-v-skill](https://github.com/haibo18/doubao-nobel-erw-ccw-protocol-v-skill) |
 | 2026-12-06 15:08 | 文学 | 牙买加·琴凯德（Jamaica Kincaid）：后殖民岛屿书写、母女关系与加勒比离散经验，自传化第一人称声音与殖民结构批评 | [doubao-nobel-jamaica-kincaid-literature-skill](https://github.com/haibo18/doubao-nobel-jamaica-kincaid-literature-skill) |
 | 2026-12-06 14:08 | 生理学或医学 | 细胞外囊泡（外泌体）作为细胞间通讯载体：蛋白/脂质/核酸穿梭、MVB 生成与靶向摄取、液体活检与无细胞治疗 | [doubao-nobel-extracellular-vesicles-exosomes-skill](https://github.com/haibo18/doubao-nobel-extracellular-vesicles-exosomes-skill) |
 | 2026-12-06 13:08 | 化学 | 离子液体（室温熔盐）：可设计离子型溶剂与电解质——阳离子–阴离子组合调控、低熔点设计及绿色化学、电化学、分离萃取与催化应用 | [doubao-nobel-ionic-liquids-skill](https://github.com/haibo18/doubao-nobel-ionic-liquids-skill) |
