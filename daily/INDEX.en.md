@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-06 18:08 | Physics | Programmable quantum simulators with Rydberg neutral-atom arrays: deterministic tweezer assembly, Rydberg-blockade long-range interactions and reconfigurable many-body spin models | [doubao-nobel-rydberg-atom-array-quantum-simulator-skill](https://github.com/haibo18/doubao-nobel-rydberg-atom-array-quantum-simulator-skill) |
 | 2026-12-06 17:09 | Economics | Heterogeneous-agent New Keynesian (HANK) macro models: monetary transmission under uninsurable income risk, liquid/illiquid assets and the empirical MPC distribution | [doubao-nobel-heterogeneous-agent-hank-macro-skill](https://github.com/haibo18/doubao-nobel-heterogeneous-agent-hank-macro-skill) |
 | 2026-12-06 16:09 | Peace | Explosive Remnants of War (ERW) and CCW Protocol V: clearance, record-keeping, risk education and assistance for post-conflict UXO and abandoned ordnance | [doubao-nobel-erw-ccw-protocol-v-skill](https://github.com/haibo18/doubao-nobel-erw-ccw-protocol-v-skill) |
 | 2026-12-06 15:08 | Literature | Jamaica Kincaid: postcolonial island writing, mother–daughter bonds and Caribbean diasporic experience, autobiographical first-person voice and critique of colonial structure | [doubao-nobel-jamaica-kincaid-literature-skill](https://github.com/haibo18/doubao-nobel-jamaica-kincaid-literature-skill) |
