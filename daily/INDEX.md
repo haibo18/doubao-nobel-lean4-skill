@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 14:08 | 生理学或医学 | 细胞外囊泡（外泌体）作为细胞间通讯载体：蛋白/脂质/核酸穿梭、MVB 生成与靶向摄取、液体活检与无细胞治疗 | [doubao-nobel-extracellular-vesicles-exosomes-skill](https://github.com/haibo18/doubao-nobel-extracellular-vesicles-exosomes-skill) |
 | 2026-12-06 13:08 | 化学 | 离子液体（室温熔盐）：可设计离子型溶剂与电解质——阳离子–阴离子组合调控、低熔点设计及绿色化学、电化学、分离萃取与催化应用 | [doubao-nobel-ionic-liquids-skill](https://github.com/haibo18/doubao-nobel-ionic-liquids-skill) |
 | 2026-12-06 12:10 | 物理学 | 缪子反常磁矩（g−2）精密测量与超出标准模型新物理：存储环回旋进动、高精度磁场/频率测量与强子真空极化理论对照 | [doubao-nobel-muon-g2-anomalous-magnetic-moment-skill](https://github.com/haibo18/doubao-nobel-muon-g2-anomalous-magnetic-moment-skill) |
 | 2026-12-06 11:08 | 生理学或医学 | 类淋巴系统（glymphatic）与脑间质废物清除：血管周 CSF–ISF 对流、星形胶质 AQP4 水通道、睡眠驱动的 β 淀粉样蛋白等代谢物清除 | [doubao-nobel-glymphatic-brain-waste-clearance-skill](https://github.com/haibo18/doubao-nobel-glymphatic-brain-waste-clearance-skill) |
