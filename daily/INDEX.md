@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 09:12 | 物理学 | 惯性约束聚变与实验室聚变点火（NIF）：间接驱动 ICF、燃烧等离子体、alpha 加热与靶丸内爆增益 | [doubao-nobel-icf-fusion-ignition-nif-skill](https://github.com/haibo18/doubao-nobel-icf-fusion-ignition-nif-skill) |
 | 2026-12-06 08:09 | 经济学 | 新闻媒体与信息市场经济学：需求驱动的媒体立场偏向、竞争与意识形态多样性及贝叶斯说服理论（Gentzkow–Shapiro） | [doubao-nobel-media-economics-news-slant-skill](https://github.com/haibo18/doubao-nobel-media-economics-news-slant-skill) |
 | 2026-12-06 07:10 | 和平 | 《武器贸易条约》（ATT）：常规武器及弹药/零部件跨境转让规制、出口人道风险评估、防转用与透明度 | [doubao-nobel-arms-trade-treaty-att-skill](https://github.com/haibo18/doubao-nobel-arms-trade-treaty-att-skill) |
 | 2026-12-06 06:08 | 文学 | 阿米塔夫·高希：印度英语小说与非虚构，殖民史、海洋贸易、迁徙离散与气候叙事 | [doubao-nobel-amitav-ghosh-literature-skill](https://github.com/haibo18/doubao-nobel-amitav-ghosh-literature-skill) |
