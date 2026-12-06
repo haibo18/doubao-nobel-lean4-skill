@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 23:08 | 经济学 | 企业管理实践的测量与实证经济学：World Management Survey 管理评分体系、目标/监控/激励实践与企业生产率/盈利/存活率关联，竞争、家族治理、人力资本与信息摩擦对管理差异的解释（Bloom–Van Reenen–Sadun） | [doubao-nobel-management-practices-firm-productivity-wms-skill](https://github.com/haibo18/doubao-nobel-management-practices-firm-productivity-wms-skill) |
 | 2026-12-06 22:08 | 和平 | 新闻自由与记者安全保护：CPJ/RSF 国际倡导、记者遇害与监禁记录、有罪不罚对抗及表达自由国际法框架（安理会 2222(2015) 号决议、UDHR/ICCPR 第 19 条） | [doubao-nobel-press-freedom-journalist-safety-skill](https://github.com/haibo18/doubao-nobel-press-freedom-journalist-safety-skill) |
 | 2026-12-06 21:09 | 文学 | 克里斯蒂娜·里韦拉·加尔萨（Cristina Rivera Garza）：墨西哥实验小说、诗歌与回忆录，女性谋杀与创伤记忆、性别与边境写作，2024 普利策回忆录/自传奖 | [doubao-nobel-cristina-rivera-garza-literature-skill](https://github.com/haibo18/doubao-nobel-cristina-rivera-garza-literature-skill) |
 | 2026-12-06 20:08 | 生理学或医学 | 胎儿→成人血红蛋白发育开关与 BCL11A 主抑制因子：γ-珠蛋白启动子直接抑制、红系特异性 +58 增强子与镰状细胞病/β地中海贫血治疗靶点 | [doubao-nobel-fetal-adult-hemoglobin-switch-bcl11a-skill](https://github.com/haibo18/doubao-nobel-fetal-adult-hemoglobin-switch-bcl11a-skill) |
