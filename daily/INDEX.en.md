@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-06 12:10 | Physics | Muon anomalous magnetic moment (g−2) precision measurement and probes of physics beyond the Standard Model: storage-ring precession, high-precision field and frequency measurement, and comparison with hadronic vacuum polarization theory | [doubao-nobel-muon-g2-anomalous-magnetic-moment-skill](https://github.com/haibo18/doubao-nobel-muon-g2-anomalous-magnetic-moment-skill) |
 | 2026-12-06 11:08 | Physiology or Medicine | Glymphatic system and brain interstitial waste clearance: perivascular CSF–ISF bulk flow, astrocytic AQP4 water channels, sleep-driven clearance of amyloid-beta and other metabolites | [doubao-nobel-glymphatic-brain-waste-clearance-skill](https://github.com/haibo18/doubao-nobel-glymphatic-brain-waste-clearance-skill) |
 | 2026-12-06 10:11 | Chemistry | Native chemical ligation (NCL) and chemical protein synthesis: chemoselective ligation of unprotected peptide segments, thioester intermediate, S-to-N acyl shift, ligation-desulfurization and site-defined glycopeptide/ubiquitin/cyclic-peptide synthesis | [doubao-nobel-native-chemical-ligation-skill](https://github.com/haibo18/doubao-nobel-native-chemical-ligation-skill) |
 | 2026-12-06 09:12 | Physics | Inertial confinement fusion and laboratory fusion ignition (NIF): indirect-drive ICF, burning plasma, alpha heating and capsule-implosion gain | [doubao-nobel-icf-fusion-ignition-nif-skill](https://github.com/haibo18/doubao-nobel-icf-fusion-ignition-nif-skill) |
