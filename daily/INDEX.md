@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 10:11 | 化学 | 天然化学连接（NCL）与化学蛋白质合成：未保护肽段化学选择性连接、硫酯中间体与 S→N 酰基转移、连接-脱硫及定点糖肽/泛素/环肽合成 | [doubao-nobel-native-chemical-ligation-skill](https://github.com/haibo18/doubao-nobel-native-chemical-ligation-skill) |
 | 2026-12-06 09:12 | 物理学 | 惯性约束聚变与实验室聚变点火（NIF）：间接驱动 ICF、燃烧等离子体、alpha 加热与靶丸内爆增益 | [doubao-nobel-icf-fusion-ignition-nif-skill](https://github.com/haibo18/doubao-nobel-icf-fusion-ignition-nif-skill) |
 | 2026-12-06 08:09 | 经济学 | 新闻媒体与信息市场经济学：需求驱动的媒体立场偏向、竞争与意识形态多样性及贝叶斯说服理论（Gentzkow–Shapiro） | [doubao-nobel-media-economics-news-slant-skill](https://github.com/haibo18/doubao-nobel-media-economics-news-slant-skill) |
 | 2026-12-06 07:10 | 和平 | 《武器贸易条约》（ATT）：常规武器及弹药/零部件跨境转让规制、出口人道风险评估、防转用与透明度 | [doubao-nobel-arms-trade-treaty-att-skill](https://github.com/haibo18/doubao-nobel-arms-trade-treaty-att-skill) |
