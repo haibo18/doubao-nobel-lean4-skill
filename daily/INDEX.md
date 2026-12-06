@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-07 02:10 | 生理学或医学 | 铁死亡（ferroptosis）：铁依赖脂质过氧化介导的调节性细胞死亡，system xc-/GSH-GPX4 抗氧化轴、PUFA-磷脂过氧化与不稳定铁催化，肿瘤诱导死亡与神经退行/缺血再灌注保护靶点（Dixon / Stockwell / Conrad / Yang） | [doubao-nobel-ferroptosis-iron-lipid-peroxidation-skill](https://github.com/haibo18/doubao-nobel-ferroptosis-iron-lipid-peroxidation-skill) |
 | 2026-12-07 01:10 | 化学 | 聚糖（碳水化合物）合成化学与糖组学：自动化固相聚糖组装、化学酶法合成与糖芯片，聚糖介导的识别、免疫与糖抗原疫苗/糖工程抗体开发（Seeberger / Wong） | [doubao-nobel-glycan-synthesis-glycomics-skill](https://github.com/haibo18/doubao-nobel-glycan-synthesis-glycomics-skill) |
 | 2026-12-07 00:08 | 物理学 | 磁斯格明子与拓扑自旋织构：DMI 稳定的手性磁涡旋、量子化拓扑数、电流驱动动力学与赛道自旋电子学（Bogdanov–Yablonskii / Rößler–Bogdanov–Pfleiderer / Mühlbauer–Pfleiderer / Heinze / Woo–Kläui–Beach） | [doubao-nobel-magnetic-skyrmion-topological-spin-texture-skill](https://github.com/haibo18/doubao-nobel-magnetic-skyrmion-topological-spin-texture-skill) |
 | 2026-12-06 23:08 | 经济学 | 企业管理实践的测量与实证经济学：World Management Survey 管理评分体系、目标/监控/激励实践与企业生产率/盈利/存活率关联，竞争、家族治理、人力资本与信息摩擦对管理差异的解释（Bloom–Van Reenen–Sadun） | [doubao-nobel-management-practices-firm-productivity-wms-skill](https://github.com/haibo18/doubao-nobel-management-practices-firm-productivity-wms-skill) |
