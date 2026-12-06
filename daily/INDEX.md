@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-07 05:08 | 经济学 | 机器学习与因果推断在实证经济学/政策评估中的交叉：异质性处理效应、因果森林、广义随机森林与自适应实验，无混淆性/重叠假设下的一致性与推断有效性（Susan Athey） | [doubao-nobel-ml-causal-inference-economics-skill](https://github.com/haibo18/doubao-nobel-ml-causal-inference-economics-skill) |
 | 2026-12-07 04:07 | 和平 | 人权捍卫者（HRDs）保护：1998 联大《人权捍卫者宣言》（A/RES/53/144）、2000 年特别报告员任务授权与维权个体受威胁/报复的保护机制；女性、土地环境、原住民、劳工、记者、律师等子群体风险与公民社会空间收缩应对 | [doubao-nobel-human-rights-defenders-protection-skill](https://github.com/haibo18/doubao-nobel-human-rights-defenders-protection-skill) |
 | 2026-12-07 03:10 | 文学 | 杰拉尔德·穆南（Gerald Murnane）：澳大利亚内省联想式实验小说，记忆、感知、身份与郊野景观书写，小说/自传/散文边界融合，《平原》《边境地区》，2018 总理文学奖小说奖、2026 AO 勋章 | [doubao-nobel-gerald-murnane-literature-skill](https://github.com/haibo18/doubao-nobel-gerald-murnane-literature-skill) |
 | 2026-12-07 02:10 | 生理学或医学 | 铁死亡（ferroptosis）：铁依赖脂质过氧化介导的调节性细胞死亡，system xc-/GSH-GPX4 抗氧化轴、PUFA-磷脂过氧化与不稳定铁催化，肿瘤诱导死亡与神经退行/缺血再灌注保护靶点（Dixon / Stockwell / Conrad / Yang） | [doubao-nobel-ferroptosis-iron-lipid-peroxidation-skill](https://github.com/haibo18/doubao-nobel-ferroptosis-iron-lipid-peroxidation-skill) |
