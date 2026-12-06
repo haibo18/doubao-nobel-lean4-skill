@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-06 13:08 | 化学 | 离子液体（室温熔盐）：可设计离子型溶剂与电解质——阳离子–阴离子组合调控、低熔点设计及绿色化学、电化学、分离萃取与催化应用 | [doubao-nobel-ionic-liquids-skill](https://github.com/haibo18/doubao-nobel-ionic-liquids-skill) |
 | 2026-12-06 12:10 | 物理学 | 缪子反常磁矩（g−2）精密测量与超出标准模型新物理：存储环回旋进动、高精度磁场/频率测量与强子真空极化理论对照 | [doubao-nobel-muon-g2-anomalous-magnetic-moment-skill](https://github.com/haibo18/doubao-nobel-muon-g2-anomalous-magnetic-moment-skill) |
 | 2026-12-06 11:08 | 生理学或医学 | 类淋巴系统（glymphatic）与脑间质废物清除：血管周 CSF–ISF 对流、星形胶质 AQP4 水通道、睡眠驱动的 β 淀粉样蛋白等代谢物清除 | [doubao-nobel-glymphatic-brain-waste-clearance-skill](https://github.com/haibo18/doubao-nobel-glymphatic-brain-waste-clearance-skill) |
 | 2026-12-06 10:11 | 化学 | 天然化学连接（NCL）与化学蛋白质合成：未保护肽段化学选择性连接、硫酯中间体与 S→N 酰基转移、连接-脱硫及定点糖肽/泛素/环肽合成 | [doubao-nobel-native-chemical-ligation-skill](https://github.com/haibo18/doubao-nobel-native-chemical-ligation-skill) |
@@ -10,7 +11,7 @@
 | 2026-12-06 07:10 | 和平 | 《武器贸易条约》（ATT）：常规武器及弹药/零部件跨境转让规制、出口人道风险评估、防转用与透明度 | [doubao-nobel-arms-trade-treaty-att-skill](https://github.com/haibo18/doubao-nobel-arms-trade-treaty-att-skill) |
 | 2026-12-06 06:08 | 文学 | 阿米塔夫·高希：印度英语小说与非虚构，殖民史、海洋贸易、迁徙离散与气候叙事 | [doubao-nobel-amitav-ghosh-literature-skill](https://github.com/haibo18/doubao-nobel-amitav-ghosh-literature-skill) |
 | 2026-12-06 05:09 | 生理学或医学 | 棕色脂肪组织与适应性产热：UCP1 线粒体内膜解偶联产热、米色脂肪招募与糖脂代谢/能量平衡 | [doubao-nobel-brown-adipose-thermogenesis-skill](https://github.com/haibo18/doubao-nobel-brown-adipose-thermogenesis-skill) |
-| 2026-12-06 04:08 | 化学 | 纳米酶（nanozyme）：无机纳米材料的本征酶样催化活性、类酶动力学与生物传感/治疗/环境应用 | [doubao-nobel-nanozyme-skill](https://github.com/haibo18/doubao-nobel-nanozyme-skill) |
+| 2026-12-06 04:08 | 化学 | 纳米酶（nanozyme）：无机纳米材料的本征酶样催化活性、类酶动力学与生物传感/治疗/环境应用 | [doubao-nobel-nanozyme-skill](https://github.com/haibo18/doubao-nanozyme-skill) |
 | 2026-12-06 03:11 | 物理学 | 量子反常霍尔效应（QAHE）实验观测：零磁场下磁性拓扑绝缘体薄膜中的霍尔电阻量子化平台与手性边缘输运 | [doubao-nobel-quantum-anomalous-hall-effect-skill](https://github.com/haibo18/doubao-nobel-quantum-anomalous-hall-effect-skill) |
 | 2026-12-06 02:09 | 经济学 | 自然资本与生物多样性经济学：Dasgupta 包容性财富核算框架——自然资本存量、超越 GDP 的进步度量与可持续性判断 | [doubao-nobel-natural-capital-biodiversity-economics-skill](https://github.com/haibo18/doubao-nobel-natural-capital-biodiversity-economics-skill) |
 | 2026-12-06 01:09 | 和平 | 《禁止生物武器公约》（BWC）：一整类大规模杀伤性武器的普遍禁止、建立信任措施与停滞的核查议定书进程 | [doubao-nobel-biological-weapons-convention-skill](https://github.com/haibo18/doubao-nobel-biological-weapons-convention-skill) |
