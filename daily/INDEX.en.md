@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-06 20:08 | Physiology or Medicine | Fetal-to-adult hemoglobin switch and BCL11A master repressor: direct gamma-globin promoter repression, erythroid-specific +58 enhancer and therapeutic target in sickle-cell disease and beta-thalassemia | [doubao-nobel-fetal-adult-hemoglobin-switch-bcl11a-skill](https://github.com/haibo18/doubao-nobel-fetal-adult-hemoglobin-switch-bcl11a-skill) |
 | 2026-12-06 19:09 | Chemistry | Chaperone-mediated protein folding: Hsp70/DnaK and GroEL–GroES chaperonin ATP-dependent folding machinery, anti-aggregation and misfolding disease | [doubao-nobel-molecular-chaperone-protein-folding-skill](https://github.com/haibo18/doubao-nobel-molecular-chaperone-protein-folding-skill) |
 | 2026-12-06 18:08 | Physics | Programmable quantum simulators with Rydberg neutral-atom arrays: deterministic tweezer assembly, Rydberg-blockade long-range interactions and reconfigurable many-body spin models | [doubao-nobel-rydberg-atom-array-quantum-simulator-skill](https://github.com/haibo18/doubao-nobel-rydberg-atom-array-quantum-simulator-skill) |
 | 2026-12-06 17:09 | Economics | Heterogeneous-agent New Keynesian (HANK) macro models: monetary transmission under uninsurable income risk, liquid/illiquid assets and the empirical MPC distribution | [doubao-nobel-heterogeneous-agent-hank-macro-skill](https://github.com/haibo18/doubao-nobel-heterogeneous-agent-hank-macro-skill) |
