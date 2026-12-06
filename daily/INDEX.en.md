@@ -2,6 +2,7 @@
 
 | Time | Field | Topic | Repository |
 |---|---|---|---|
+| 2026-12-06 09:12 | Physics | Inertial confinement fusion and laboratory fusion ignition (NIF): indirect-drive ICF, burning plasma, alpha heating and capsule-implosion gain | [doubao-nobel-icf-fusion-ignition-nif-skill](https://github.com/haibo18/doubao-nobel-icf-fusion-ignition-nif-skill) |
 | 2026-12-06 08:09 | Economics | Economics of news media and information markets: demand-driven media slant, competition and ideological diversity, and Bayesian persuasion (Gentzkow–Shapiro) | [doubao-nobel-media-economics-news-slant-skill](https://github.com/haibo18/doubao-nobel-media-economics-news-slant-skill) |
 | 2026-12-06 07:10 | Peace | Arms Trade Treaty (ATT): regulating international transfers of conventional arms, ammunition and parts/components, humanitarian export risk assessment, diversion prevention and transparency | [doubao-nobel-arms-trade-treaty-att-skill](https://github.com/haibo18/doubao-nobel-arms-trade-treaty-att-skill) |
 | 2026-12-06 06:08 | Literature | Amitav Ghosh: Indian English-language fiction and non-fiction on colonial history, oceanic trade, migration and diaspora, and climate narrative | [doubao-nobel-amitav-ghosh-literature-skill](https://github.com/haibo18/doubao-nobel-amitav-ghosh-literature-skill) |
