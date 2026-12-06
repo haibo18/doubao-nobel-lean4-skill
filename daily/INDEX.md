@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-07 07:11 | 化学 | m6A 可逆 RNA 甲基化与 RNA 表观遗传（epitranscriptomics）化学：writer/eraser/reader 酶学层级、SAM 甲基供体与 α-KG/Fe(II)/O2 依赖去甲基化、转录组修饰图谱与 mRNA 命运调控；可逆修饰沉积/去除/识别的动力学与调控层级（Chuan He） | [doubao-nobel-rna-m6a-methylation-epitranscriptomics-skill](https://github.com/haibo18/doubao-nobel-rna-m6a-methylation-epitranscriptomics-skill) |
 | 2026-12-07 06:09 | 物理学 | 超材料、变换光学与超表面：人工结构材料参数工程、负折射、坐标变换光学与相位不连续平板光学；目标 ε/μ 张量可实现域、宽带低损耗实现边界与平面超表面相位/振幅/偏振调控可达范围（Pendry / Smith / Capasso） | [doubao-nobel-metamaterials-transformation-optics-metasurface-skill](https://github.com/haibo18/doubao-nobel-metamaterials-transformation-optics-metasurface-skill) |
 | 2026-12-07 05:08 | 经济学 | 机器学习与因果推断在实证经济学/政策评估中的交叉：异质性处理效应、因果森林、广义随机森林与自适应实验，无混淆性/重叠假设下的一致性与推断有效性（Susan Athey） | [doubao-nobel-ml-causal-inference-economics-skill](https://github.com/haibo18/doubao-nobel-ml-causal-inference-economics-skill) |
 | 2026-12-07 04:07 | 和平 | 人权捍卫者（HRDs）保护：1998 联大《人权捍卫者宣言》（A/RES/53/144）、2000 年特别报告员任务授权与维权个体受威胁/报复的保护机制；女性、土地环境、原住民、劳工、记者、律师等子群体风险与公民社会空间收缩应对 | [doubao-nobel-human-rights-defenders-protection-skill](https://github.com/haibo18/doubao-nobel-human-rights-defenders-protection-skill) |
