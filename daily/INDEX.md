@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-07 12:10 | 物理学 | 反氢囚禁与反物质精密比较：ATHENA/ALPHA 合作组在 CERN AD–ELENA 的反氢合成、磁囚禁、激光光谱与引力测量，检验 CPT 对称性与弱等效原理；1995 LEAR 首产反氢、2002 ATHENA 冷反氢（Nature 419:456）、2010 ALPHA 首次磁囚禁、2016/2018 1S–2S 光谱、2023 ALPHA-g 引力测量（Nature 621:71）；Hangst / Landua，尚未获诺奖 | [doubao-nobel-antihydrogen-trap-antimatter-precision-skill](https://github.com/haibo18/doubao-nobel-antihydrogen-trap-antimatter-precision-skill) |
 | 2026-12-07 11:09 | 经济学 | Reinhart–Rogoff 主权债务、银行危机与金融危机长周期比较研究：This Time Is Different: Eight Centuries of Financial Folly（Princeton UP, 2009）覆盖约 66 国八个世纪的银行危机、内外主权违约、通胀/汇率危机与房价序列；私人信贷扩张—银行危机—主权债务危机—公共债务累积联动；2022 Clarivate 引文桂冠（Reinhart / Rogoff） | [doubao-nobel-reinhart-rogoff-financial-crisis-debt-cycles-skill](https://github.com/haibo18/doubao-nobel-reinhart-rogoff-financial-crisis-debt-cycles-skill) |
 | 2026-12-07 10:12 | 和平 | 《儿童权利公约》（CRC）框架下的儿童权利保护与最佳利益原则：1989-11-20 联大第44/25号决议通过、1990-09-02 生效；不歧视、最佳利益、存活发展、尊重儿童意见四项一般原则；1991 年设立儿童权利委员会监督履约，三项任择议定书（武装冲突 OPAC、买卖儿童/卖淫/色情 OPSC、来文程序 OP3） | [doubao-nobel-crc-child-rights-convention-skill](https://github.com/haibo18/doubao-nobel-crc-child-rights-convention-skill) |
 | 2026-12-07 09:15 | 文学 | 杰丝米恩·沃德（Jesmyn Ward）：美国墨西哥湾沿岸黑人小说与回忆录，家庭纽带、种族与贫困、卡特里娜飓风创伤、南方哥特与奴隶历史记忆；两次美国国家图书奖小说奖（2011《Salvage the Bones》、2017《Sing, Unburied, Sing》），2017 麦克阿瑟奖、2022 国会图书馆美国小说奖，2026 Neustadt 国际文学奖入围 | [doubao-nobel-jesmyn-ward-literature-skill](https://github.com/haibo18/doubao-nobel-jesmyn-ward-literature-skill) |
