@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-07 10:12 | 和平 | 《儿童权利公约》（CRC）框架下的儿童权利保护与最佳利益原则：1989-11-20 联大第44/25号决议通过、1990-09-02 生效；不歧视、最佳利益、存活发展、尊重儿童意见四项一般原则；1991 年设立儿童权利委员会监督履约，三项任择议定书（武装冲突 OPAC、买卖儿童/卖淫/色情 OPSC、来文程序 OP3） | [doubao-nobel-crc-child-rights-convention-skill](https://github.com/haibo18/doubao-nobel-crc-child-rights-convention-skill) |
 | 2026-12-07 09:15 | 文学 | 杰丝米恩·沃德（Jesmyn Ward）：美国墨西哥湾沿岸黑人小说与回忆录，家庭纽带、种族与贫困、卡特里娜飓风创伤、南方哥特与奴隶历史记忆；两次美国国家图书奖小说奖（2011《Salvage the Bones》、2017《Sing, Unburied, Sing》），2017 麦克阿瑟奖、2022 国会图书馆美国小说奖，2026 Neustadt 国际文学奖入围 | [doubao-nobel-jesmyn-ward-literature-skill](https://github.com/haibo18/doubao-nobel-jesmyn-ward-literature-skill) |
 | 2026-12-07 08:09 | 生理学或医学 | 白血病干细胞（LSC）与肿瘤干细胞层级范式：稀有自我更新亚群驱动肿瘤起始、维持与复发的层级模型，SCID/NOD-SCID 异种移植与有限稀释鉴定 CD34+CD38− 白血病起始细胞；层级模型与随机模型、克隆演化/可塑性之争（John E. Dick） | [doubao-nobel-leukemia-stem-cell-csc-paradigm-skill](https://github.com/haibo18/doubao-nobel-leukemia-stem-cell-csc-paradigm-skill) |
 | 2026-12-07 07:11 | 化学 | m6A 可逆 RNA 甲基化与 RNA 表观遗传（epitranscriptomics）化学：writer/eraser/reader 酶学层级、SAM 甲基供体与 α-KG/Fe(II)/O2 依赖去甲基化、转录组修饰图谱与 mRNA 命运调控；可逆修饰沉积/去除/识别的动力学与调控层级（Chuan He） | [doubao-nobel-rna-m6a-methylation-epitranscriptomics-skill](https://github.com/haibo18/doubao-nobel-rna-m6a-methylation-epitranscriptomics-skill) |
