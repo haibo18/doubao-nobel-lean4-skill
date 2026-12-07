@@ -2,6 +2,7 @@
 
 | 时间 | 学科 | 课题 | 仓库 |
 |---|---|---|---|
+| 2026-12-07 08:09 | 生理学或医学 | 白血病干细胞（LSC）与肿瘤干细胞层级范式：稀有自我更新亚群驱动肿瘤起始、维持与复发的层级模型，SCID/NOD-SCID 异种移植与有限稀释鉴定 CD34+CD38− 白血病起始细胞；层级模型与随机模型、克隆演化/可塑性之争（John E. Dick） | [doubao-nobel-leukemia-stem-cell-csc-paradigm-skill](https://github.com/haibo18/doubao-nobel-leukemia-stem-cell-csc-paradigm-skill) |
 | 2026-12-07 07:11 | 化学 | m6A 可逆 RNA 甲基化与 RNA 表观遗传（epitranscriptomics）化学：writer/eraser/reader 酶学层级、SAM 甲基供体与 α-KG/Fe(II)/O2 依赖去甲基化、转录组修饰图谱与 mRNA 命运调控；可逆修饰沉积/去除/识别的动力学与调控层级（Chuan He） | [doubao-nobel-rna-m6a-methylation-epitranscriptomics-skill](https://github.com/haibo18/doubao-nobel-rna-m6a-methylation-epitranscriptomics-skill) |
 | 2026-12-07 06:09 | 物理学 | 超材料、变换光学与超表面：人工结构材料参数工程、负折射、坐标变换光学与相位不连续平板光学；目标 ε/μ 张量可实现域、宽带低损耗实现边界与平面超表面相位/振幅/偏振调控可达范围（Pendry / Smith / Capasso） | [doubao-nobel-metamaterials-transformation-optics-metasurface-skill](https://github.com/haibo18/doubao-nobel-metamaterials-transformation-optics-metasurface-skill) |
 | 2026-12-07 05:08 | 经济学 | 机器学习与因果推断在实证经济学/政策评估中的交叉：异质性处理效应、因果森林、广义随机森林与自适应实验，无混淆性/重叠假设下的一致性与推断有效性（Susan Athey） | [doubao-nobel-ml-causal-inference-economics-skill](https://github.com/haibo18/doubao-nobel-ml-causal-inference-economics-skill) |
